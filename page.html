@@ -1,0 +1,1181 @@
+<!DOCTYPE html><html lang="en-US" data-gbh-docs-theme="dark" class="" style="--scrollbar-offset: 15px;"><head><script async="" src="https://scripts.clarity.ms/0.8.66/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/x1pglct4u1?ref=wordpress"></script><script data-no-optimize="1">var litespeed_docref=sessionStorage.getItem("litespeed_docref");litespeed_docref&&(Object.defineProperty(document,"referrer",{get:function(){return litespeed_docref}}),sessionStorage.removeItem("litespeed_docref"));</script> <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"> <script>(function(){var d="dark";var k="gbhDocsThemeV3";try{document.documentElement.setAttribute('data-gbh-docs-theme',localStorage.getItem(k)||d);}catch(e){document.documentElement.setAttribute('data-gbh-docs-theme',d);}})();</script> <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"><title>Farming System Documentation | Games by Hyper</title><meta name="description" content="Read Games by Hyper documentation for Unreal Engine setup, updates, support and product workflows."><link rel="canonical" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/farming-system/"><meta property="og:locale" content="en_US"><meta property="og:type" content="article"><meta property="og:title" content="Farming System Documentation | Games by Hyper"><meta property="og:description" content="Read Games by Hyper documentation for Unreal Engine setup, updates, support and product workflows."><meta property="og:url" content="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/farming-system/"><meta property="og:site_name" content="Games by Hyper"><meta property="article:publisher" content="https://www.facebook.com/Games-by-Hyper-101666655982052"><meta property="og:image" content="/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-001.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:description" content="The Farming System is a data-table-driven crop system for growth stages, harvest types, regrowth, crop quality, decay, requirements, seasons, sickness."><meta name="twitter:image" content="/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-001.png"><meta name="twitter:site" content="@GamesByHyper"><meta name="twitter:label1" content="Est. reading time"><meta name="twitter:data1" content="4 minutes"> <script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/","url":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/","name":"Farming System Documentation | Games by Hyper","isPartOf":{"@id":"https:\/\/gamesbyhyper.com\/#website"},"datePublished":"2026-05-25T18:49:10+00:00","description":"Read Games by Hyper documentation for Unreal Engine setup, updates, support and product workflows.","breadcrumb":{"@id":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/gamesbyhyper.com\/"},{"@type":"ListItem","position":2,"name":"Docs","item":"https:\/\/gamesbyhyper.com\/docs\/"},{"@type":"ListItem","position":3,"name":"Farming System"}]},{"@type":"WebSite","@id":"https:\/\/gamesbyhyper.com\/#website","url":"https:\/\/gamesbyhyper.com\/","name":"Games by Hyper","description":"Build your dream game in Unreal Engine. Skip 50,000 hours of work.","publisher":{"@id":"https:\/\/gamesbyhyper.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/gamesbyhyper.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/gamesbyhyper.com\/#organization","name":"Games by Hyper","url":"https:\/\/gamesbyhyper.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/gamesbyhyper.com\/#\/schema\/logo\/image\/","url":"https:\/\/gamesbyhyper.com\/wp-content\/uploads\/2022\/08\/cropped-Hyper_Logo_Icon_Square-1.png","contentUrl":"https:\/\/gamesbyhyper.com\/wp-content\/uploads\/2022\/08\/cropped-Hyper_Logo_Icon_Square-1.png","width":512,"height":512,"caption":"Games by Hyper"},"image":{"@id":"https:\/\/gamesbyhyper.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/Games-by-Hyper-101666655982052","https:\/\/x.com\/GamesByHyper","https:\/\/www.youtube.com\/@GamesByHyper","https:\/\/www.reddit.com\/user\/GamesByHyper","https:\/\/www.linkedin.com\/company\/games-by-hyper\/","https:\/\/discord.com\/invite\/gamesbyhyper"]},{"@type":"TechArticle","@id":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/#techarticle","mainEntityOfPage":{"@id":"https:\/\/gamesbyhyper.com\/docs\/construction-and-survival-mechanics\/farming-system\/#webpage"},"headline":"Farming System","description":"The Farming System is a data-table-driven crop system for growth stages, harvest types, regrowth, crop quality, decay, requirements, seasons, sickness.","datePublished":"2026-05-25T18:49:10+00:00","dateModified":"2026-05-25T18:49:10+00:00","author":{"@type":"Organization","name":"Games by Hyper","url":"https:\/\/gamesbyhyper.com\/"},"publisher":{"@type":"Organization","name":"Games by Hyper","url":"https:\/\/gamesbyhyper.com\/"},"image":["\/wp-content\/uploads\/docs\/Construction%20and%20Survival%20Mechanics\/Farming%20System\/farming-system-03-farming-system-screenshot-001.png"]}]}</script> <link rel="dns-prefetch" href="//static.klaviyo.com"><link rel="dns-prefetch" href="//www.googletagmanager.com"><link rel="dns-prefetch" href="//www.google-analytics.com"><link rel="dns-prefetch" href="//b4159288.smushcdn.com"><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://www.google-analytics.com"><link rel="preconnect" href="https://static.klaviyo.com"><link rel="alternate" type="application/rss+xml" title="Games by Hyper » Feed" href="https://gamesbyhyper.com/feed/"><link rel="alternate" type="application/rss+xml" title="Games by Hyper » Comments Feed" href="https://gamesbyhyper.com/comments/feed/"> <script>document.documentElement.classList.remove( 'no-js' );</script> <style>.lazyload,
+			.lazyloading {
+				max-width: 100%;
+			}</style><style id="wp-img-auto-sizes-contain-inline-css">img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */</style><style id="woocommerce-inline-inline-css">.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */</style><link data-optimized="1" rel="stylesheet" id="wp-components-css" href="https://gamesbyhyper.com/wp-content/litespeed/css/1ae5dca911415667009873669d7722aa.css?ver=31b60" media="all"><link data-optimized="1" rel="stylesheet" id="woocommerce_subscriptions_gifting-css" href="https://gamesbyhyper.com/wp-content/litespeed/css/8c563b05c071b866ac650325efaec016.css?ver=57c9d" media="all"><link data-optimized="1" rel="stylesheet" id="wcsatt-css-css" href="https://gamesbyhyper.com/wp-content/litespeed/css/241a1d00a44d4b3ef530172f84e37b58.css?ver=4bd71" media="all"><link data-optimized="1" rel="stylesheet" id="gbh-docs-experience-css" href="https://gamesbyhyper.com/wp-content/litespeed/css/034e4ebee7d05113aa81c2bb4b454421.css?ver=d4a33" media="all"><style id="kadence-blocks-global-variables-inline-css">:root {--global-kb-font-size-sm:clamp(0.8rem, 0.73rem + 0.217vw, 0.9rem);--global-kb-font-size-md:clamp(1.1rem, 0.995rem + 0.326vw, 1.25rem);--global-kb-font-size-lg:clamp(1.75rem, 1.576rem + 0.543vw, 2rem);--global-kb-font-size-xl:clamp(2.25rem, 1.728rem + 1.63vw, 3rem);--global-kb-font-size-xxl:clamp(2.5rem, 1.456rem + 3.26vw, 4rem);--global-kb-font-size-xxxl:clamp(2.75rem, 0.489rem + 7.065vw, 6rem);}
+/*# sourceURL=kadence-blocks-global-variables-inline-css */</style> <script type="text/javascript">window._nslDOMReady = (function () {
+                const executedCallbacks = new Set();
+            
+                return function (callback) {
+                    /**
+                    * Third parties might dispatch DOMContentLoaded events, so we need to ensure that we only run our callback once!
+                    */
+                    if (executedCallbacks.has(callback)) return;
+            
+                    const wrappedCallback = function () {
+                        if (executedCallbacks.has(callback)) return;
+                        executedCallbacks.add(callback);
+                        callback();
+                    };
+            
+                    if (document.readyState === "complete" || document.readyState === "interactive") {
+                        wrappedCallback();
+                    } else {
+                        document.addEventListener("DOMContentLoaded", wrappedCallback);
+                    }
+                };
+            })();</script><script id="woocommerce-google-analytics-integration-gtag-js-after">/* Google Analytics for WooCommerce (gtag.js) */
+					window.dataLayer = window.dataLayer || [];
+					function gtag(){dataLayer.push(arguments);}
+					// Set up default consent state.
+					for ( const mode of [{"analytics_storage":"denied","ad_storage":"denied","ad_user_data":"denied","ad_personalization":"denied","region":["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IS","IE","IT","LV","LI","LT","LU","MT","NL","NO","PL","PT","RO","SK","SI","ES","SE","GB","CH"]}] || [] ) {
+						gtag( "consent", "default", { "wait_for_update": 500, ...mode } );
+					}
+					gtag("js", new Date());
+					gtag("set", "developer_id.dOGY3NW", true);
+					gtag("config", "G-VK9YY0RNJC", {"track_404":true,"allow_google_signals":true,"logged_in":false,"linker":{"domains":[],"allow_incoming":false},"custom_map":{"dimension1":"logged_in"}});
+//# sourceURL=woocommerce-google-analytics-integration-gtag-js-after</script> <script id="WCPAY_ASSETS-js-extra">var wcpayAssets = {"url":"https://gamesbyhyper.com/wp-content/plugins/woocommerce-payments/dist/"};
+//# sourceURL=WCPAY_ASSETS-js-extra</script> <script id="wc-settings-dep-in-header-js-after">console.warn( "Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-editor-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059" );
+console.warn( "Scripts that have a dependency on [wc-settings, wc-blocks-checkout] must be loaded in the footer, klaviyo-klaviyo-checkout-block-view-script was registered to load in the header, but has been switched to load in the footer instead. See https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5059" );
+//# sourceURL=wc-settings-dep-in-header-js-after</script> <link rel="https://api.w.org/" href="https://gamesbyhyper.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://gamesbyhyper.com/wp-json/wp/v2/docs/297956"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://gamesbyhyper.com/xmlrpc.php?rsd"><meta name="generator" content="WordPress 7.0"><meta name="generator" content="WooCommerce 10.9.1"><link rel="shortlink" href="https://gamesbyhyper.com/?p=297956"> <script type="text/javascript">(function(c, l, a, r, i, t, y) {
+				c[a] = c[a] || function() {
+					(c[a].q = c[a].q || []).push(arguments)
+				};
+				t = l.createElement(r);
+				t.async = 1;
+				t.src = "https://www.clarity.ms/tag/" + i + "?ref=wordpress";
+				y = l.getElementsByTagName(r)[0];
+				y.parentNode.insertBefore(t, y);
+			})(window, document, "clarity", "script", "x1pglct4u1");</script> <style>/* Thanks to https://github.com/paulirish/lite-youtube-embed and https://css-tricks.com/responsive-iframes/ */
+			.smush-lazyload-video {
+				min-height: 240px;
+				min-width: 320px;
+				--smush-video-aspect-ratio: 16/9;background-color: #000;position: relative;display: block;contain: content;background-position: center center;background-size: cover;cursor: pointer;
+			}
+			.smush-lazyload-video.loading{cursor:progress}
+			.smush-lazyload-video::before{content:'';display:block;position:absolute;top:0;background-image:linear-gradient(rgba(0,0,0,0.6),transparent);background-position:top;background-repeat:repeat-x;height:60px;width:100%;transition:all .2s cubic-bezier(0,0,0.2,1)}
+			.smush-lazyload-video::after{content:"";display:block;padding-bottom:calc(100% / (var(--smush-video-aspect-ratio)))}
+			.smush-lazyload-video > iframe{width:100%;height:100%;position:absolute;top:0;left:0;border:0;opacity:0;transition:opacity .5s ease-in}
+			.smush-lazyload-video.smush-lazyloaded-video > iframe{opacity:1}
+			.smush-lazyload-video > .smush-play-btn{z-index:10;position: absolute;top:0;left:0;bottom:0;right:0;}
+			.smush-lazyload-video > .smush-play-btn > .smush-play-btn-inner{opacity:0.75;display:flex;align-items: center;width:68px;height:48px;position:absolute;cursor:pointer;transform:translate3d(-50%,-50%,0);top:50%;left:50%;z-index:1;background-repeat:no-repeat;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="red"/><path d="M45 24 27 14v20" fill="white"/></svg>');filter:grayscale(100%);transition:filter .5s cubic-bezier(0,0,0.2,1), opacity .5s cubic-bezier(0,0,0.2,1);border:none}
+			.smush-lazyload-video:hover .smush-play-btn-inner,.smush-lazyload-video .smush-play-btn-inner:focus{filter:none;opacity:1}
+			.smush-lazyload-video > .smush-play-btn > .smush-play-btn-inner span{display:none;width:100%;text-align:center;}
+			.smush-lazyload-video.smush-lazyloaded-video{cursor:unset}
+			.smush-lazyload-video.video-loaded::before,.smush-lazyload-video.smush-lazyloaded-video > .smush-play-btn,.smush-lazyload-video.loading > .smush-play-btn{display:none;opacity:0;pointer-events:none}
+			.smush-lazyload-video.smush-lazyload-vimeo > .smush-play-btn > .smush-play-btn-inner{background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 203 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m0.25116 9.0474c0-4.9968 4.0507-9.0474 9.0474-9.0474h184.4c4.997 0 9.048 4.0507 9.048 9.0474v101.91c0 4.996-4.051 9.047-9.048 9.047h-184.4c-4.9968 0-9.0474-4.051-9.0474-9.047v-101.91z' fill='%2317d5ff' fill-opacity='.7'/%3E%3Cpath d='m131.1 59.05c0.731 0.4223 0.731 1.4783 0 1.9006l-45.206 26.099c-0.7316 0.4223-1.646-0.1056-1.646-0.9504v-52.199c0-0.8448 0.9144-1.3727 1.646-0.9504l45.206 26.099z' fill='%23fff'/%3E%3C/svg%3E%0A");width:81px}
+							.wp-embed-responsive .wp-has-aspect-ratio .wp-block-embed__wrapper.has-smush-lazyload-video:before{padding-top:0!important;}.wp-embed-responsive .wp-embed-aspect-21-9 .smush-lazyload-video::after{padding-bottom:42.85%;}.wp-embed-responsive .wp-embed-aspect-18-9 .smush-lazyload-video::after{padding-bottom:50%;}.wp-embed-responsive .wp-embed-aspect-16-9 .smush-lazyload-video::after{padding-bottom:56.25%;}.wp-embed-responsive .wp-embed-aspect-4-3 .smush-lazyload-video::after{padding-bottom:75%;}.wp-embed-responsive .wp-embed-aspect-1-1 .smush-lazyload-video::after{padding-bottom:100%;}.wp-embed-responsive .wp-embed-aspect-9-16 .smush-lazyload-video::after{padding-bottom:177.77%;}.wp-embed-responsive .wp-embed-aspect-1-2 .smush-lazyload-video::after{padding-bottom:200%;}</style> <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script> <style>.no-js img.lazyload {
+				display: none;
+			}
+
+			figure.wp-block-image img.lazyloading {
+				min-width: 150px;
+			}
+
+			.lazyload,
+			.lazyloading {
+				--smush-placeholder-width: 100px;
+				--smush-placeholder-bg-max-width: 120px;
+				--smush-placeholder-aspect-ratio: 1/1;
+				width: var(--smush-image-width, var(--smush-placeholder-width)) !important;
+				aspect-ratio: var(--smush-image-aspect-ratio, var(--smush-placeholder-aspect-ratio)) !important;
+			}
+
+						.lazyload {
+				opacity: 0;
+			}
+
+			.lazyloading {
+				border: 0 !important;
+				opacity: 1;
+				background: rgba(255, 255, 255, 0) url('https://gamesbyhyper.com/wp-content/plugins/wp-smush-pro/app/assets/images/lazyloader-1.svg') no-repeat center !important;
+				background-size: 16px auto !important; /* fallback for browsers without min/max */
+				background-size: 16px auto !important;
+				min-width: 16px;
+			}</style><noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript><link rel="icon" href="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/cropped-android-chrome-512x512-1-1-32x32.png?lossy=2&amp;strip=1&amp;avif=1" sizes="32x32"><link rel="icon" href="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/cropped-android-chrome-512x512-1-1-192x192.png?lossy=2&amp;strip=1&amp;avif=1" sizes="192x192"><link rel="apple-touch-icon" href="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/cropped-android-chrome-512x512-1-1-180x180.png?lossy=2&amp;strip=1&amp;avif=1"><meta name="msapplication-TileImage" content="https://gamesbyhyper.com/wp-content/uploads/2022/08/cropped-android-chrome-512x512-1-1-270x270.png"><style type="text/css">div.nsl-container[data-align="left"] {
+    text-align: left;
+}
+
+div.nsl-container[data-align="center"] {
+    text-align: center;
+}
+
+div.nsl-container[data-align="right"] {
+    text-align: right;
+}
+
+
+div.nsl-container div.nsl-container-buttons a[data-plugin="nsl"] {
+    text-decoration: none;
+    box-shadow: none;
+    border: 0;
+}
+
+div.nsl-container .nsl-container-buttons {
+    display: flex;
+    padding: 5px 0;
+}
+
+div.nsl-container.nsl-container-block .nsl-container-buttons {
+    display: inline-grid;
+    grid-template-columns: minmax(145px, auto);
+}
+
+div.nsl-container-block-fullwidth .nsl-container-buttons {
+    flex-flow: column;
+    align-items: center;
+}
+
+div.nsl-container-block-fullwidth .nsl-container-buttons a,
+div.nsl-container-block .nsl-container-buttons a {
+    flex: 1 1 auto;
+    display: block;
+    margin: 5px 0;
+    width: 100%;
+}
+
+div.nsl-container-inline {
+    margin: -5px;
+    text-align: left;
+}
+
+div.nsl-container-inline .nsl-container-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+div.nsl-container-inline .nsl-container-buttons a {
+    margin: 5px;
+    display: inline-block;
+}
+
+div.nsl-container-grid .nsl-container-buttons {
+    flex-flow: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+div.nsl-container-grid .nsl-container-buttons a {
+    flex: 1 1 auto;
+    display: block;
+    margin: 5px;
+    max-width: 280px;
+    width: 100%;
+}
+
+@media only screen and (min-width: 650px) {
+    div.nsl-container-grid .nsl-container-buttons a {
+        width: auto;
+    }
+}
+
+div.nsl-container .nsl-button {
+    cursor: pointer;
+    vertical-align: top;
+    border-radius: 4px;
+}
+
+div.nsl-container .nsl-button-default {
+    color: #fff;
+    display: flex;
+}
+
+div.nsl-container .nsl-button-icon {
+    display: inline-block;
+}
+
+div.nsl-container .nsl-button-svg-container {
+    flex: 0 0 auto;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+}
+
+div.nsl-container svg {
+    height: 24px;
+    width: 24px;
+    vertical-align: top;
+}
+
+div.nsl-container .nsl-button-default div.nsl-button-label-container {
+    margin: 0 24px 0 12px;
+    padding: 10px 0;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: .25px;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: clip;
+    white-space: nowrap;
+    flex: 1 1 auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-transform: none;
+    display: inline-block;
+}
+
+div.nsl-container .nsl-button-google[data-skin="light"] {
+    box-shadow: inset 0 0 0 1px #747775;
+    color: #1f1f1f;
+}
+
+div.nsl-container .nsl-button-google[data-skin="dark"] {
+    box-shadow: inset 0 0 0 1px #8E918F;
+    color: #E3E3E3;
+}
+
+div.nsl-container .nsl-button-google[data-skin="neutral"] {
+    color: #1F1F1F;
+}
+
+div.nsl-container .nsl-button-google div.nsl-button-label-container {
+    font-family: "Roboto Medium", Roboto, Helvetica, Arial, sans-serif;
+}
+
+div.nsl-container .nsl-button-apple .nsl-button-svg-container {
+    padding: 0 6px;
+}
+
+div.nsl-container .nsl-button-apple .nsl-button-svg-container svg {
+    height: 40px;
+    width: auto;
+}
+
+div.nsl-container .nsl-button-apple[data-skin="light"] {
+    color: #000;
+    box-shadow: 0 0 0 1px #000;
+}
+
+div.nsl-container .nsl-button-facebook[data-skin="white"] {
+    color: #000;
+    box-shadow: inset 0 0 0 1px #000;
+}
+
+div.nsl-container .nsl-button-facebook[data-skin="light"] {
+    color: #1877F2;
+    box-shadow: inset 0 0 0 1px #1877F2;
+}
+
+div.nsl-container .nsl-button-spotify[data-skin="white"] {
+    color: #191414;
+    box-shadow: inset 0 0 0 1px #191414;
+}
+
+div.nsl-container .nsl-button-apple div.nsl-button-label-container {
+    font-size: 17px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+div.nsl-container .nsl-button-slack div.nsl-button-label-container {
+    font-size: 17px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+div.nsl-container .nsl-button-slack[data-skin="light"] {
+    color: #000000;
+    box-shadow: inset 0 0 0 1px #DDDDDD;
+}
+
+div.nsl-container .nsl-button-tiktok[data-skin="light"] {
+    color: #161823;
+    box-shadow: 0 0 0 1px rgba(22, 24, 35, 0.12);
+}
+
+
+div.nsl-container .nsl-button-kakao {
+    color: rgba(0, 0, 0, 0.85);
+}
+
+.nsl-clear {
+    clear: both;
+}
+
+.nsl-container {
+    clear: both;
+}
+
+.nsl-disabled-provider .nsl-button {
+    filter: grayscale(1);
+    opacity: 0.8;
+}
+
+/*Button align start*/
+
+div.nsl-container-inline[data-align="left"] .nsl-container-buttons {
+    justify-content: flex-start;
+}
+
+div.nsl-container-inline[data-align="center"] .nsl-container-buttons {
+    justify-content: center;
+}
+
+div.nsl-container-inline[data-align="right"] .nsl-container-buttons {
+    justify-content: flex-end;
+}
+
+
+div.nsl-container-grid[data-align="left"] .nsl-container-buttons {
+    justify-content: flex-start;
+}
+
+div.nsl-container-grid[data-align="center"] .nsl-container-buttons {
+    justify-content: center;
+}
+
+div.nsl-container-grid[data-align="right"] .nsl-container-buttons {
+    justify-content: flex-end;
+}
+
+div.nsl-container-grid[data-align="space-around"] .nsl-container-buttons {
+    justify-content: space-around;
+}
+
+div.nsl-container-grid[data-align="space-between"] .nsl-container-buttons {
+    justify-content: space-between;
+}
+
+/* Button align end*/
+
+/* Redirect */
+
+#nsl-redirect-overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1000000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(1px);
+    background-color: RGBA(0, 0, 0, .32);;
+}
+
+#nsl-redirect-overlay-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#nsl-redirect-overlay-spinner {
+    content: '';
+    display: block;
+    margin: 20px;
+    border: 9px solid RGBA(0, 0, 0, .6);
+    border-top: 9px solid #fff;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px RGBA(0, 0, 0, .6), 0 0 0 1px RGBA(0, 0, 0, .6);
+    width: 40px;
+    height: 40px;
+    animation: nsl-loader-spin 2s linear infinite;
+}
+
+@keyframes nsl-loader-spin {
+    0% {
+        transform: rotate(0deg)
+    }
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+#nsl-redirect-overlay-title {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #3C434A;
+}
+
+#nsl-redirect-overlay-text {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    text-align: center;
+    font-size: 14px;
+    color: #3C434A;
+}
+
+/* Redirect END*/</style><style type="text/css">/* Notice fallback */
+#nsl-notices-fallback {
+    position: fixed;
+    right: 10px;
+    top: 10px;
+    z-index: 10000;
+}
+
+.admin-bar #nsl-notices-fallback {
+    top: 42px;
+}
+
+#nsl-notices-fallback > div {
+    position: relative;
+    background: #fff;
+    border-left: 4px solid #fff;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .1);
+    margin: 5px 15px 2px;
+    padding: 1px 20px;
+}
+
+#nsl-notices-fallback > div.error {
+    display: block;
+    border-left-color: #dc3232;
+}
+
+#nsl-notices-fallback > div.updated {
+    display: block;
+    border-left-color: #46b450;
+}
+
+#nsl-notices-fallback p {
+    margin: .5em 0;
+    padding: 2px;
+}
+
+#nsl-notices-fallback > div:after {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    content: '\00d7';
+    display: block;
+    height: 16px;
+    width: 16px;
+    line-height: 16px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+}</style><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/fender_analytics.37a265ef24da1ae3c155.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/static.4b32329590ba0a30b266.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/vendors~static~in_app_forms~signup_forms~post_identification_sync~web_personalization~client_identity~server_side_cookies~reviews~telemetry~customerHubRoot~contentBlocks~favorites~faq~.2ad7773e449273b547ef.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/runtime.ebc2837829ff244f292a.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/sharedUtils.a2d4c2c22755e0e33b96.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/vendors~in_app_forms~signup_forms~client_identity~telemetry~onsite-triggering-v2~.84f06bbcdc5310b095cd.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/vendors~in_app_forms~signup_forms~reviews~atlas.0201e888d834a3782e3a.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/vendors~in_app_forms~signup_forms.a899b049d575de74ade1.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/default~in_app_forms~signup_forms.92c22cf14f00552595db.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/signup_forms.d90b380ec6191f18f116.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/post_identification_sync.5de16c54c8d3f88bb8c7.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/event_adapter.5679e9d0f30d3e9ba6b9.js?cb=2" crossorigin="anonymous"></script><script type="text/javascript" async="" src="https://static-tracking.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/telemetry.2e75ba505e9a35833868.js?cb=2" crossorigin="anonymous"></script><link rel="stylesheet" type="text/css" href="https://static.klaviyo.com/onsite/js/build-preview/commit-b794da4d580c8fb56a3ca53af791837fdcf12fb5/532.0e7e190ea756de832333.css" crossorigin="anonymous"><style id="_goober"> .go3176171171{color:#000000;line-height:normal;}.go3176171171 p{margin:0px;}.go3176171171 span{display:inline;}.go3176171171 ol,.go3176171171  ul{padding:0 0 0 48px;margin:0;}.go3176171171 ul{list-style-type:disc;}.go3176171171 li{line-height:18px;}.go3176171171 a{color:#0066cc;text-decoration:underline;border-bottom:none;}.go2226349200{margin-top:var(--safe-area-inset-top, env(safe-area-inset-top));margin-bottom:var(--safe-area-inset-bottom, env(safe-area-inset-bottom));margin-left:var(--safe-area-inset-left, env(safe-area-inset-left));margin-right:var(--safe-area-inset-right, env(safe-area-inset-right));}.go4163827588{margin-top:47px;margin-bottom:34px;margin-left:0;margin-right:0;}.go2665961590{margin-top:35px;margin-bottom:0;margin-left:0;margin-right:0;}.go1596356512 > div{padding-bottom:8px;padding-top:8px;}.go2324193863.go2324193863.go2324193863:focus-visible{outline-width:2px;outline-style:auto;outline-color:#1C65AD;outline-offset:0;}.go1102772938.go1102772938.go1102772938 [data-testid='form-row']{margin-bottom:calc((1 - 1) * 1%);}.go1272136950.go1272136950.go1272136950::before{content:'';background-color:rgba(20, 20, 20, 0.5);height:100%;width:100%;left:0;top:0;bottom:0;right:0;position:fixed;z-index:90000;opacity:1;}.go3754826361.go3754826361.go3754826361::before{content:'';height:100%;background-color:#FFFFFF;top:-50%;width:100%;position:absolute;}.go249761392.go249761392.go249761392::before{content:'';display:block;min-height:0px;width:100%;}.go249761392.go249761392.go249761392::after{content:'';display:block;min-height:0px;width:100%;}.go417382439.go417382439.go417382439 [href]:focus-visible{outline-width:2px;outline-style:auto;outline-color:#1C65AD;}.go3623435737.go3623435737.go3623435737{display:flex;justify-content:flex-start;padding:10px 10px 10px 10px;position:relative;flex:1 0 0;}.go310894487.go310894487.go310894487{display:flex;justify-content:flex-start;padding:10px 6px 10px 6px;position:relative;flex:1 0 0;}.go3787345210.go3787345210.go3787345210{display:flex;flex-grow:1;flex-direction:column;align-self:flex-end;}.go1633040139.go1633040139.go1633040139{box-sizing:border-box;border-radius:0px;padding-left:16px;padding-right:0px;padding-top:0px;padding-bottom:0px;height:54px;text-align:left;color:#000000;font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:2px;background-color:rgba(255,255,255,0);border:1px solid;border-color:rgba(96,106,114);}.go1633040139.go1633040139.go1633040139::placeholder{color:#767676;font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;letter-spacing:2px;}.go1633040139.go1633040139.go1633040139::-moz-placeholder{line-height:54px;}.go1633040139.go1633040139.go1633040139:hover{border-color:rgba(0,0,0) !important;}.go1633040139.go1633040139.go1633040139:focus-visible{outline-width:2px;outline-style:auto;outline-color:rgba(0,0,0);outline-offset:0;}.go2142782980.go2142782980.go2142782980{color:#000000;font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;letter-spacing:2px;padding-bottom:6px;}.go515759879.go515759879.go515759879{display:flex;justify-content:flex-start;padding:10px 10px 10px 10px;position:relative;background-color:rgba(255,255,255,0);flex:1 0 0;}.go3634373664.go3634373664.go3634373664{background:#000;border-radius:24px;border-style:none;border-color:#211D1C;border-width:3px;color:#FFFFFF;font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:700;letter-spacing:2px;line-height:1;font-style:normal;white-space:normal;padding-top:0px;padding-bottom:0px;text-align:center;word-break:break-word;align-self:flex-end;cursor:pointer;height:40px;width:100%;}.go3634373664.go3634373664.go3634373664:focus-visible{outline-width:2px;outline-style:auto;outline-color:rgba(0,0,0);outline-offset:0;}.go966953675.go966953675.go966953675{pointer-events:none;}.go4033861592.go4033861592.go4033861592{pointer-events:auto;}.go1469908009.go1469908009.go1469908009{background:rgba(255,255,255,0);border-radius:3px;border-style:none;border-color:#000000;border-width:0px;color:#000000;font-family:Helvetica, Arial, sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;line-height:1;font-style:normal;white-space:normal;padding-top:0px;padding-bottom:0px;text-align:center;word-break:break-word;align-self:flex-end;cursor:pointer;height:40px;width:100%;}.go1469908009.go1469908009.go1469908009:focus-visible{outline-width:2px;outline-style:auto;outline-color:rgba(0,0,0);outline-offset:0;}</style></head><body class="wp-singular docs-template-default single single-docs postid-297956 wp-custom-logo wp-embed-responsive wp-theme-kadence wp-child-theme-gbh-v2 theme-kadence woocommerce-js gbh-v2-docs-native footer-on-bottom hide-focus-outline link-style-standard content-title-style-normal content-width-normal content-style-boxed content-vertical-padding-show non-transparent-header mobile-non-transparent-header gbh-v2-theme gbh-docs-experience gbh-docs-dark-default"><div class="gbh-docs-app gbh-docs-app--single" data-gbh-docs-app="" style="--docs-adminbar-h: 0px;"><header class="gbh-v2-topbar gbh-docs-topbar" aria-label="Games by Hyper documentation header"><div class="gbh-v2-topbar-inner gbh-docs-topbar__inner">
+<a class="gbh-v2-shell-brand gbh-docs-brand" href="https://gamesbyhyper.com/" aria-label="Games by Hyper home">
+<img class="gbh-v2-shell-logo gbh-docs-brand__logo lazyautosizes ls-is-cached lazyloaded" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1" alt="Games by Hyper" data-srcset="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1 2560w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled-1440x441.png?lossy=2&amp;strip=1&amp;avif=1 1440w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-300x92.png?lossy=2&amp;strip=1&amp;avif=1 300w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1024x313.png?lossy=2&amp;strip=1&amp;avif=1 1024w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-768x235.png?lossy=2&amp;strip=1&amp;avif=1 768w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1536x470.png?lossy=2&amp;strip=1&amp;avif=1 1536w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-2048x627.png?lossy=2&amp;strip=1&amp;avif=1 2048w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1080x331.png?lossy=2&amp;strip=1&amp;avif=1 1080w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1280x392.png?lossy=2&amp;strip=1&amp;avif=1 1280w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-980x300.png?lossy=2&amp;strip=1&amp;avif=1 980w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-480x147.png?lossy=2&amp;strip=1&amp;avif=1 480w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1&amp;size=156x0 156w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1&amp;size=157x0 157w" data-sizes="auto" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1" style="--smush-placeholder-width: 2560px; --smush-placeholder-aspect-ratio: 2560/784;" data-original-sizes="(max-width: 2560px) 100vw, 2560px" sizes="156px" srcset="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1 2560w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled-1440x441.png?lossy=2&amp;strip=1&amp;avif=1 1440w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-300x92.png?lossy=2&amp;strip=1&amp;avif=1 300w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1024x313.png?lossy=2&amp;strip=1&amp;avif=1 1024w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-768x235.png?lossy=2&amp;strip=1&amp;avif=1 768w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1536x470.png?lossy=2&amp;strip=1&amp;avif=1 1536w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-2048x627.png?lossy=2&amp;strip=1&amp;avif=1 2048w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1080x331.png?lossy=2&amp;strip=1&amp;avif=1 1080w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1280x392.png?lossy=2&amp;strip=1&amp;avif=1 1280w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-980x300.png?lossy=2&amp;strip=1&amp;avif=1 980w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-480x147.png?lossy=2&amp;strip=1&amp;avif=1 480w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1&amp;size=156x0 156w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1&amp;size=157x0 157w"><noscript><img class="gbh-v2-shell-logo gbh-docs-brand__logo" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&strip=1&avif=1" alt="Games by Hyper" srcset="https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled.png?lossy=2&amp;strip=1&amp;avif=1 2560w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-scaled-1440x441.png?lossy=2&amp;strip=1&amp;avif=1 1440w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-300x92.png?lossy=2&amp;strip=1&amp;avif=1 300w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1024x313.png?lossy=2&amp;strip=1&amp;avif=1 1024w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-768x235.png?lossy=2&amp;strip=1&amp;avif=1 768w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1536x470.png?lossy=2&amp;strip=1&amp;avif=1 1536w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-2048x627.png?lossy=2&amp;strip=1&amp;avif=1 2048w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1080x331.png?lossy=2&amp;strip=1&amp;avif=1 1080w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-1280x392.png?lossy=2&amp;strip=1&amp;avif=1 1280w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-980x300.png?lossy=2&amp;strip=1&amp;avif=1 980w, https://b4159288.smushcdn.com/4159288/wp-content/uploads/2022/08/Hyper-logo-480x147.png?lossy=2&amp;strip=1&amp;avif=1 480w" sizes="(max-width: 2560px) 100vw, 2560px"></noscript>
+</a><div class="gbh-docs-topbar__search"><form class="gbh-docs-search gbh-docs-search--topbar" data-gbh-docs-search="" role="search" action="https://gamesbyhyper.com/docs/" method="get">
+<label>
+<span class="screen-reader-text">Search</span>
+<input type="search" name="s" data-gbh-docs-search-input="" placeholder="Search" autocomplete="off">
+</label>
+<button type="submit" aria-expanded="false">Search</button><div class="gbh-docs-search-results" data-gbh-docs-search-results="" role="status" aria-live="polite"></div></form></div><nav class="gbh-docs-topbar__actions" aria-label="Documentation actions">
+<button type="button" class="gbh-docs-theme-toggle" data-gbh-docs-theme-toggle="" aria-pressed="true" aria-label="Switch documentation theme">
+<span data-gbh-docs-theme-label="">Dark</span>
+</button>
+<a class="gbh-v2-topbar-icon-link gbh-v2-topbar-wishlist gbh-docs-wishlist-link" href="https://gamesbyhyper.com/my-account/?redirect_to=https%3A%2F%2Fgamesbyhyper.com%2Fmy-account%2Fwishlist%2F" aria-label="Wishlist" title="Wishlist"><span aria-hidden="true"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16s-6-3.6-6-8a3.2 3.2 0 0 1 5.7-2A3.2 3.2 0 0 1 16 8c0 4.4-6 8-6 8Z"></path></svg></span><span class="screen-reader-text">Wishlist</span></a><div class="gbh-notifications is-guest" data-gbh-notifications="" data-gbh-notifications-guest="1" data-gbh-docs-notifications-ready="1">
+<button type="button" class="gbh-notifications__toggle" data-gbh-notifications-toggle="" aria-expanded="false" aria-label="Notifications 1">
+<span class="gbh-notifications__icon" aria-hidden="true">
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 17h5l-1.4-1.4A2 2 0 0 1 18 14.2V11a6 6 0 1 0-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5"></path><path d="M9 17a3 3 0 0 0 6 0"></path></svg>
+</span>
+<span class="gbh-notifications__badge" data-gbh-notifications-count="">1</span>
+</button><div class="gbh-notifications__panel" data-gbh-notifications-panel="" hidden="hidden"><div class="gbh-notifications__head">
+<strong>Notifications</strong></div><div class="gbh-notifications__list" data-gbh-notifications-list=""><article class="gbh-notification-item gbh-notification-item--guest is-unread"><div class="gbh-notification-item__body"><h4>Log in for personal offers</h4><p>Sign in to see personal discounts, review rewards, product updates, and account-only offers.</p></div><div class="gbh-notification-item__actions">
+<a class="gbh-notification-item__primary" href="https://gamesbyhyper.com/my-account/?redirect_to=https%3A%2F%2Fgamesbyhyper.com%2Fmy-account%2Fmy-library%2F%3Flibrary_tab%3Dpersonal-offers">Log in</a></div></article></div></div></div>
+<a class="gbh-v2-topbar-link gbh-v2-topbar-cart gbh-docs-cart-link" href="https://gamesbyhyper.com/cart/" data-gbh-cart-link="">
+<span>Cart</span>
+<span class="gbh-v2-cart-count">(0)</span>
+</a>
+<a class="gbh-v2-topbar-button" href="https://gamesbyhyper.com/my-account/" data-gbh-account-link="">Sign In / Login</a></nav></div></header><div class="gbh-docs-mobile-bar">
+<button type="button" data-gbh-docs-sidebar-toggle="">Menu</button>
+<button type="button" data-gbh-docs-toc-toggle="">On this page</button></div><div class="gbh-docs-backdrop" data-gbh-docs-backdrop=""></div><div class="gbh-docs-layout"><aside class="gbh-docs-sidebar" data-gbh-docs-sidebar="" aria-label="Documentation navigation"><div class="gbh-docs-sidebar__head">
+<a href="https://gamesbyhyper.com/docs/">Documentation</a>
+<button type="button" class="gbh-docs-icon-button gbh-docs-sidebar__close" data-gbh-docs-sidebar-close="" aria-label="Close navigation">×</button></div><div class="gbh-docs-sidebar__search"><form class="gbh-docs-search gbh-docs-search--sidebar" data-gbh-docs-search="" role="search" action="https://gamesbyhyper.com/docs/" method="get">
+<label>
+<span class="screen-reader-text">Search Games by Hyper documentation</span>
+<input type="search" name="s" data-gbh-docs-search-input="" placeholder="Search documentation" autocomplete="off">
+</label>
+<button type="submit">Search</button><div class="gbh-docs-search-results" data-gbh-docs-search-results="" role="status" aria-live="polite"></div></form></div>
+<label class="gbh-docs-filter">
+<span>Filter</span>
+<input type="search" data-gbh-docs-filter="" placeholder="Search pages" autocomplete="off">
+</label><nav class="gbh-docs-nav" aria-label="Documentation categories"><ul><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="getting started start here use the automatic integration tool migrate and integrate hyper set up your map to play in set up your own character set up your main menu and game map customize the ui configure attributes set up inventory for the player change inventory type on interact locations customize your datatables make your own equipment customize modules set up your game environment prepare landscape for building system determine respawn mode set up water volume swimming set up mesh to actor swap set up game mechanics in your world change background music and battle music add your world map set up first narrative"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="12" height="12" rx="2"></rect><path d="M8 4v12"></path><path d="M10 7h4"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/getting-started/" title="Getting Started"><span class="gbh-docs-nav-title">Getting Started</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/start-here/" title="Start Here"><span class="gbh-docs-nav-title">Start Here</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/use-the-automatic-integration-tool/" title="Use the Automatic Integration Tool"><span class="gbh-docs-nav-title">Use the Automatic Integration Tool</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/migrate-and-integrate-hyper/" title="Migrate and Integrate Hyper"><span class="gbh-docs-nav-title">Migrate and Integrate Hyper</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-your-map-to-play-in/" title="Set Up Your Map to Play In"><span class="gbh-docs-nav-title">Set Up Your Map to Play In</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-your-own-character/" title="Set Up Your Own Character"><span class="gbh-docs-nav-title">Set Up Your Own Character</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-your-main-menu-and-game-map/" title="Set Up Your Main Menu and Game Map"><span class="gbh-docs-nav-title">Set Up Your Main Menu and Game Map</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/customize-the-ui/" title="Customize the UI"><span class="gbh-docs-nav-title">Customize the UI</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/configure-attributes/" title="Configure Attributes"><span class="gbh-docs-nav-title">Configure Attributes</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-inventory-for-the-player/" title="Set Up Inventory for the Player"><span class="gbh-docs-nav-title">Set Up Inventory for the Player</span></a></li><li><a class="is-overflowing" href="https://gamesbyhyper.com/docs/getting-started/change-inventory-type-on-interact-locations/" title="Change Inventory Type on Interact Locations"><span class="gbh-docs-nav-title" style="--docs-nav-marquee-distance: 31px; --docs-nav-marquee-duration: 5.5s;">Change Inventory Type on Interact Locations</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/customize-your-datatables/" title="Customize Your Datatables"><span class="gbh-docs-nav-title">Customize Your Datatables</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/make-your-own-equipment/" title="Make your own Equipment"><span class="gbh-docs-nav-title">Make your own Equipment</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/customize-modules/" title="Customize Modules"><span class="gbh-docs-nav-title">Customize Modules</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-your-game-environment/" title="Set Up Your Game Environment"><span class="gbh-docs-nav-title">Set Up Your Game Environment</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/prepare-landscape-for-building-system/" title="Prepare Landscape for Building System"><span class="gbh-docs-nav-title">Prepare Landscape for Building System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/determine-respawn-mode/" title="Determine Respawn Mode"><span class="gbh-docs-nav-title">Determine Respawn Mode</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-water-volume-swimming/" title="Set Up Water Volume Swimming"><span class="gbh-docs-nav-title">Set Up Water Volume Swimming</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-mesh-to-actor-swap/" title="Set Up Mesh to Actor Swap"><span class="gbh-docs-nav-title">Set Up Mesh to Actor Swap</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-game-mechanics-in-your-world/" title="Set Up Game Mechanics in Your World"><span class="gbh-docs-nav-title">Set Up Game Mechanics in Your World</span></a></li><li><a class="is-overflowing" href="https://gamesbyhyper.com/docs/getting-started/change-background-music-and-battle-music/" title="Change Background Music and Battle Music"><span class="gbh-docs-nav-title" style="--docs-nav-marquee-distance: 28px; --docs-nav-marquee-duration: 5.5s;">Change Background Music and Battle Music</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/add-your-world-map/" title="Add Your World Map"><span class="gbh-docs-nav-title">Add Your World Map</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/getting-started/set-up-first-narrative/" title="Set Up First Narrative"><span class="gbh-docs-nav-title">Set Up First Narrative</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="project foundations template logic and flexibility gameplay tags datamanagement folder structure unified tag mapper hyper ai studio agent integration kit"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="12" height="12" rx="2"></rect><path d="M8 4v12"></path><path d="M10 7h4"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/project-foundations/" title="Project Foundations"><span class="gbh-docs-nav-title">Project Foundations</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/template-logic-and-flexibility/" title="Template Logic and flexibility"><span class="gbh-docs-nav-title">Template Logic and flexibility</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/gameplay-tags/" title="Gameplay Tags"><span class="gbh-docs-nav-title">Gameplay Tags</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/datamanagement/" title="Datamanagement"><span class="gbh-docs-nav-title">Datamanagement</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/folder-structure/" title="Folder Structure"><span class="gbh-docs-nav-title">Folder Structure</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/unified-tag-mapper/" title="Unified Tag Mapper"><span class="gbh-docs-nav-title">Unified Tag Mapper</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/project-foundations/hyper-ai-studio/" title="Hyper AI Studio"><span class="gbh-docs-nav-title">Hyper AI Studio</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/dry_runtrue/agent-integration-kit/" title="Agent Integration Kit"><span class="gbh-docs-nav-title">Agent Integration Kit</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="item management inventory system jigsaw inventory list inventory respawn actor manager hotbar crafting item allocator vendor interactive foliage"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5 10 4l6 3.5v5L10 16l-6-3.5v-5Z"></path><path d="M4.5 8 10 11l5.5-3"></path><path d="M10 11v5"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/item-management/" title="Item Management"><span class="gbh-docs-nav-title">Item Management</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/item-management/inventory/" title="Inventory System"><span class="gbh-docs-nav-title">Inventory System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/jigsaw-inventory/" title="Jigsaw Inventory"><span class="gbh-docs-nav-title">Jigsaw Inventory</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/list-inventory/" title="List Inventory"><span class="gbh-docs-nav-title">List Inventory</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/respawn-actor-manager/" title="Respawn Actor Manager"><span class="gbh-docs-nav-title">Respawn Actor Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/hotbar/" title="Hotbar"><span class="gbh-docs-nav-title">Hotbar</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/crafting/" title="Crafting"><span class="gbh-docs-nav-title">Crafting</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/item-allocator/" title="Item Allocator"><span class="gbh-docs-nav-title">Item Allocator</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/vendor/" title="Vendor"><span class="gbh-docs-nav-title">Vendor</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/item-management/interactive-foliage/" title="Interactive Foliage"><span class="gbh-docs-nav-title">Interactive Foliage</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="interaction and feedback interaction system outliner system"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l9 8-4 .7 2.4 4-2.3 1.3-2.3-4-2.8 2V3Z"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/interaction-and-feedback/" title="Interaction and Feedback"><span class="gbh-docs-nav-title">Interaction and Feedback</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/interaction-and-feedback/interaction-system/" title="Interaction System"><span class="gbh-docs-nav-title">Interaction System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/interaction-and-feedback/outliner-system/" title="Outliner System"><span class="gbh-docs-nav-title">Outliner System</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="ui main menu hud information prompt radial menu icon creator"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="10" rx="2"></rect><path d="M8 17h4"></path><path d="M10 14v3"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/ui/" title="UI"><span class="gbh-docs-nav-title">UI</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/ui/main-menu/" title="Main Menu"><span class="gbh-docs-nav-title">Main Menu</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ui/hud/" title="HUD"><span class="gbh-docs-nav-title">HUD</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ui/information-prompt/" title="Information Prompt"><span class="gbh-docs-nav-title">Information Prompt</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ui/radial-menu/" title="Radial Menu"><span class="gbh-docs-nav-title">Radial Menu</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ui/icon-creator/" title="Icon Creator"><span class="gbh-docs-nav-title">Icon Creator</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="locomotion animation framework extended movement component leader posing custom-skeletal-meshes"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="m12.8 7.2-2 5.6-5.6 2 2-5.6 5.6-2Z"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/locomotion/" title="Locomotion"><span class="gbh-docs-nav-title">Locomotion</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/locomotion/animation-framework/" title="Animation Framework"><span class="gbh-docs-nav-title">Animation Framework</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/locomotion/extended-movement-component/" title="Extended Movement Component"><span class="gbh-docs-nav-title">Extended Movement Component</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/locomotion/leader-posing/" title="Leader Posing"><span class="gbh-docs-nav-title">Leader Posing</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/locomotion/custom-skeletal-meshes/" title="Custom-Skeletal-Meshes"><span class="gbh-docs-nav-title">Custom-Skeletal-Meshes</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="combat attribute manager team affiliation equipment manager ragdoll system ability system target locking weapon attachment system combat framework actor health lootable corpse corpse decomposition"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 4 5v5c0 3.8 2.3 6 6 7 3.7-1 6-3.2 6-7V5l-6-2Z"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/combat/" title="Combat"><span class="gbh-docs-nav-title">Combat</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/combat/attribute-manager/" title="Attribute Manager"><span class="gbh-docs-nav-title">Attribute Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/team-affiliation/" title="Team Affiliation"><span class="gbh-docs-nav-title">Team Affiliation</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/equipment-manager/" title="Equipment Manager"><span class="gbh-docs-nav-title">Equipment Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/ragdoll-system/" title="Ragdoll System"><span class="gbh-docs-nav-title">Ragdoll System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/ability-system/" title="Ability System"><span class="gbh-docs-nav-title">Ability System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/target-locking/" title="Target Locking"><span class="gbh-docs-nav-title">Target Locking</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/weapon-attachment-system/" title="Weapon Attachment System"><span class="gbh-docs-nav-title">Weapon Attachment System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/combat-framework/" title="Combat Framework"><span class="gbh-docs-nav-title">Combat Framework</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/actor-health/" title="Actor Health"><span class="gbh-docs-nav-title">Actor Health</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/lootable-corpse/" title="Lootable Corpse"><span class="gbh-docs-nav-title">Lootable Corpse</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/combat/corpse-decomposition/" title="Corpse Decomposition"><span class="gbh-docs-nav-title">Corpse Decomposition</span></a></li></ul></details></li><li class="gbh-docs-nav-term is-active-branch is-current-term" data-gbh-docs-nav-item="" data-filter-text="construction and survival mechanics building system mineable rocks tree cutting farming system fishing system swimming system bury storage skinning system"><details class="gbh-docs-nav-details" open=""><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.5 4 3.5 3.5"></path><path d="M14.2 5.8 6 14l-2 1 1-2 8.2-8.2"></path><path d="m10.5 6 1.8-1.8 3.5 3.5-1.8 1.8"></path></svg></span><a class="gbh-docs-nav-category-link is-current-category is-overflowing" href="https://gamesbyhyper.com/docs-category/construction-and-survival-mechanics/" aria-current="page" title="Construction and Survival Mechanics"><span class="gbh-docs-nav-title" style="--docs-nav-marquee-distance: 48px; --docs-nav-marquee-duration: 6.3s;">Construction and Survival Mechanics</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/building-system/" title="Building System"><span class="gbh-docs-nav-title">Building System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/mineable-rocks/" title="Mineable Rocks"><span class="gbh-docs-nav-title">Mineable Rocks</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/tree-cutting/" title="Tree Cutting"><span class="gbh-docs-nav-title">Tree Cutting</span></a></li><li><a class="is-current" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/farming-system/" aria-current="page" title="Farming System"><span class="gbh-docs-nav-title">Farming System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/fishing-system/" title="Fishing System"><span class="gbh-docs-nav-title">Fishing System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/swimming-system/" title="Swimming System"><span class="gbh-docs-nav-title">Swimming System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/bury-storage/" title="Bury Storage"><span class="gbh-docs-nav-title">Bury Storage</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/skinning-system/" title="Skinning System"><span class="gbh-docs-nav-title">Skinning System</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="game management global save system respawn system session manager game mode system event manager spectate system player manager team manager score manager level instance manager"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="2.5"></circle><path d="M10 3v2"></path><path d="M10 15v2"></path><path d="M3 10h2"></path><path d="M15 10h2"></path><path d="m5.1 5.1 1.4 1.4"></path><path d="m13.5 13.5 1.4 1.4"></path><path d="m14.9 5.1-1.4 1.4"></path><path d="m6.5 13.5-1.4 1.4"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/game-management/" title="Game Management"><span class="gbh-docs-nav-title">Game Management</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/game-management/global-save-system/" title="Global Save System"><span class="gbh-docs-nav-title">Global Save System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/respawn-system/" title="Respawn System"><span class="gbh-docs-nav-title">Respawn System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/session-manager/" title="Session Manager"><span class="gbh-docs-nav-title">Session Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/game-mode-system/" title="Game Mode System"><span class="gbh-docs-nav-title">Game Mode System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/event-manager/" title="Event Manager"><span class="gbh-docs-nav-title">Event Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/spectate-system/" title="Spectate System"><span class="gbh-docs-nav-title">Spectate System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/player-manager/" title="Player Manager"><span class="gbh-docs-nav-title">Player Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/team-manager/" title="Team Manager"><span class="gbh-docs-nav-title">Team Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/score-manager/" title="Score Manager"><span class="gbh-docs-nav-title">Score Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/game-management/level-instance-manager/" title="Level Instance Manager"><span class="gbh-docs-nav-title">Level Instance Manager</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="multiplayer online multiplayer framework replication subsystem chat system console command manager emote system guild manager"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"></circle><path d="M3 17c1-2.6 2.7-3.9 5-3.9s4 1.3 5 3.9"></path><path d="M13 5.2a2.5 2.5 0 0 1 0 4.6"></path><path d="M14.5 13.2c1.3.5 2.1 1.7 2.5 3.8"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/multiplayer/" title="Multiplayer"><span class="gbh-docs-nav-title">Multiplayer</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/online-multiplayer-framework/" title="Online Multiplayer Framework"><span class="gbh-docs-nav-title">Online Multiplayer Framework</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/replication-subsystem/" title="Replication Subsystem"><span class="gbh-docs-nav-title">Replication Subsystem</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/chat-system/" title="Chat System"><span class="gbh-docs-nav-title">Chat System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/console-command-manager/" title="Console Command Manager"><span class="gbh-docs-nav-title">Console Command Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/emote-system/" title="Emote System"><span class="gbh-docs-nav-title">Emote System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/multiplayer/guild-manager/" title="Guild Manager"><span class="gbh-docs-nav-title">Guild Manager</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="ai basic ai routine driven npc framework companion system"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v4"></path><path d="M10 13v4"></path><path d="M3 10h4"></path><path d="M13 10h4"></path><path d="m5.5 5.5 2.8 2.8"></path><path d="m11.7 11.7 2.8 2.8"></path><path d="m14.5 5.5-2.8 2.8"></path><path d="m8.3 11.7-2.8 2.8"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/ai/" title="AI"><span class="gbh-docs-nav-title">AI</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/ai/basic-ai/" title="Basic AI"><span class="gbh-docs-nav-title">Basic AI</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ai/routine-driven-npc-framework/" title="Routine Driven NPC Framework"><span class="gbh-docs-nav-title">Routine Driven NPC Framework</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/ai/companion-system/" title="Companion System"><span class="gbh-docs-nav-title">Companion System</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="exploration and narrative dialogue system memory system quest manager map system teleport system guide system visual novel system region manager inspection system databank and codex system sequence manager"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="m12.8 7.2-2 5.6-5.6 2 2-5.6 5.6-2Z"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/exploration-and-narrative/" title="Exploration and Narrative"><span class="gbh-docs-nav-title">Exploration and Narrative</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/dialogue-system/" title="Dialogue System"><span class="gbh-docs-nav-title">Dialogue System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/memory-system/" title="Memory System"><span class="gbh-docs-nav-title">Memory System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/quest-manager/" title="Quest Manager"><span class="gbh-docs-nav-title">Quest Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/map-system/" title="Map System"><span class="gbh-docs-nav-title">Map System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/teleport-system/" title="Teleport System"><span class="gbh-docs-nav-title">Teleport System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/guide-system/" title="Guide System"><span class="gbh-docs-nav-title">Guide System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/visual-novel-system/" title="Visual Novel System"><span class="gbh-docs-nav-title">Visual Novel System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/region-manager/" title="Region Manager"><span class="gbh-docs-nav-title">Region Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/inspection-system/" title="Inspection System"><span class="gbh-docs-nav-title">Inspection System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/databank-and-codex-system/" title="Databank and Codex System"><span class="gbh-docs-nav-title">Databank and Codex System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/exploration-and-narrative/sequence-manager/" title="Sequence Manager"><span class="gbh-docs-nav-title">Sequence Manager</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="progression and leveling level manager unlock system reputation system"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h12"></path><path d="M6 13V8"></path><path d="M10 13V5"></path><path d="M14 13v-3"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/progression-and-leveling/" title="Progression and Leveling"><span class="gbh-docs-nav-title">Progression and Leveling</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/progression-and-leveling/level-manager/" title="Level Manager"><span class="gbh-docs-nav-title">Level Manager</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/progression-and-leveling/unlock-system/" title="Unlock System"><span class="gbh-docs-nav-title">Unlock System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/progression-and-leveling/reputation-system/" title="Reputation System"><span class="gbh-docs-nav-title">Reputation System</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="security and control systems lock system security system trap defense system turret defense system permission manager"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="12" height="8" rx="2"></rect><path d="M7 9V7a3 3 0 1 1 6 0v2"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/security-and-control-systems/" title="Security and Control Systems"><span class="gbh-docs-nav-title">Security and Control Systems</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/security-and-control-systems/lock-system/" title="Lock System"><span class="gbh-docs-nav-title">Lock System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/security-and-control-systems/security-system/" title="Security System"><span class="gbh-docs-nav-title">Security System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/security-and-control-systems/trap-defense-system/" title="Trap Defense System"><span class="gbh-docs-nav-title">Trap Defense System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/security-and-control-systems/turret-defense-system/" title="Turret Defense system"><span class="gbh-docs-nav-title">Turret Defense system</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/security-and-control-systems/permission-manager/" title="Permission Manager"><span class="gbh-docs-nav-title">Permission Manager</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="character and player systems mount system character previewer"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"></circle><path d="M3 17c1-2.6 2.7-3.9 5-3.9s4 1.3 5 3.9"></path><path d="M13 5.2a2.5 2.5 0 0 1 0 4.6"></path><path d="M14.5 13.2c1.3.5 2.1 1.7 2.5 3.8"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/character-and-player-systems/" title="Character and Player Systems"><span class="gbh-docs-nav-title">Character and Player Systems</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/character-and-player-systems/mount-system/" title="Mount System"><span class="gbh-docs-nav-title">Mount System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/character-and-player-systems/character-previewer/" title="Character Previewer"><span class="gbh-docs-nav-title">Character Previewer</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="environmental control and immersion time and day night cycle management weather system background music system footstep system"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4c-7 0-11 4-11 9 0 2 1 4 3 4 5 0 9-4 9-11Z"></path><path d="M7 13c2-1 4-3 6-6"></path></svg></span><a class="gbh-docs-nav-category-link is-overflowing" href="https://gamesbyhyper.com/docs-category/environmental-control-and-immersion/" title="Environmental Control and Immersion"><span class="gbh-docs-nav-title" style="--docs-nav-marquee-distance: 58px; --docs-nav-marquee-duration: 6.7s;">Environmental Control and Immersion</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/environmental-control-and-immersion/time-and-day-night-cycle-management/" title="Time and Day Night Cycle management"><span class="gbh-docs-nav-title">Time and Day Night Cycle management</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environmental-control-and-immersion/weather-system/" title="Weather System"><span class="gbh-docs-nav-title">Weather System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environmental-control-and-immersion/background-music-system/" title="Background Music System"><span class="gbh-docs-nav-title">Background Music System</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environmental-control-and-immersion/footstep-system/" title="Footstep System"><span class="gbh-docs-nav-title">Footstep System</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="environment building auto landscape cave deform ditch forest basic biome generator path props spline"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.5 4 3.5 3.5"></path><path d="M14.2 5.8 6 14l-2 1 1-2 8.2-8.2"></path><path d="m10.5 6 1.8-1.8 3.5 3.5-1.8 1.8"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/environment-building/" title="Environment Building"><span class="gbh-docs-nav-title">Environment Building</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/auto-landscape/" title="Auto Landscape"><span class="gbh-docs-nav-title">Auto Landscape</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/cave/" title="Cave"><span class="gbh-docs-nav-title">Cave</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/deform/" title="Deform"><span class="gbh-docs-nav-title">Deform</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/ditch/" title="Ditch"><span class="gbh-docs-nav-title">Ditch</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/forest-basic/" title="Forest Basic"><span class="gbh-docs-nav-title">Forest Basic</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/biome-generator/" title="Biome Generator"><span class="gbh-docs-nav-title">Biome Generator</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/path/" title="Path"><span class="gbh-docs-nav-title">Path</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/props/" title="Props"><span class="gbh-docs-nav-title">Props</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/environment-building/spline/" title="Spline"><span class="gbh-docs-nav-title">Spline</span></a></li></ul></details></li><li class="gbh-docs-nav-term" data-gbh-docs-nav-item="" data-filter-text="performance object pooler mesh to actor swap system"><details class="gbh-docs-nav-details"><summary><span class="gbh-docs-nav-summary-main"><span class="gbh-docs-category-icon gbh-docs-nav-icon"><svg class="gbh-v2-icon-svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="12" height="12" rx="2"></rect><path d="M8 4v12"></path><path d="M10 7h4"></path></svg></span><a class="gbh-docs-nav-category-link" href="https://gamesbyhyper.com/docs-category/performance/" title="Performance"><span class="gbh-docs-nav-title">Performance</span></a></span><span class="gbh-docs-nav-chevron" aria-hidden="true"></span></summary><ul class="gbh-docs-nav-docs"><li><a class="" href="https://gamesbyhyper.com/docs/performance/object-pooler/" title="Object Pooler"><span class="gbh-docs-nav-title">Object Pooler</span></a></li><li><a class="" href="https://gamesbyhyper.com/docs/performance/mesh-to-actor-swap-system/" title="Mesh to Actor Swap System"><span class="gbh-docs-nav-title">Mesh to Actor Swap System</span></a></li></ul></details></li></ul></nav></aside><main id="gbh-docs-main" class="gbh-docs-main"><nav class="gbh-docs-breadcrumbs" aria-label="Breadcrumbs">
+<a href="https://gamesbyhyper.com/">Home</a>
+<span>/</span>
+<a href="https://gamesbyhyper.com/docs/">Docs</a>
+<span>/</span>
+<a href="https://gamesbyhyper.com/docs-category/construction-and-survival-mechanics/">Construction and Survival Mechanics</a>
+<span>/</span>
+<span>Farming System</span></nav><article class="gbh-docs-article"><header class="gbh-docs-article__header"><h1>Farming System</h1><p>
+Updated May 25, 2026</p></header><div class="gbh-docs-content" data-gbh-docs-content=""><p>The <strong>Farming System</strong> is a data-table-driven crop system for growth stages, harvest types, regrowth, crop quality, decay, requirements, seasons, sickness state, sprinklers, and farming data configuration.</p><p class="&quot;ecosystem-links&quot;">For shared setup guidance, see the <a href="/docs/getting-started/migrate-and-integrate-hyper/">Migration Guide</a> and <a href="/docs/getting-started/migrate-and-integrate-hyper/">Integration Guide</a>. Use the <a href="/docs/system-atlas/">System Atlas</a> to look up functions, variables, events, components, and ownership references. Use this page for farming-specific behavior and crop data setup.</p><h1 data-gbh-docs-heading-title="Related Videos" id="related-videos">Related Videos<a class="gbh-docs-heading-anchor" href="#related-videos" aria-label="Copy link to Related Videos" title="Copy section link">#</a></h1><p><strong>Version note:</strong> Some videos may have been recorded before V4. Concepts still apply, but asset names, component names, and folder locations may differ. Treat this written documentation as the source of truth.</p><ul class="&quot;resource-list&quot; gbh-docs-video-list"><li class="gbh-docs-video-item"><figure class="hyper-video-embed gbh-docs-video-embed"><figcaption class="gbh-docs-video-embed__label">Ultimate Farming System walkthrough</figcaption><div class="smush-lazyload-video smush-lazyload-youtube smush-lazyloaded-video video-loaded gbh-docs-video-ready" style="--smush-video-aspect-ratio: 16/9" data-bg-image="url(https://gamesbyhyper.com/wp-admin/admin-ajax.php?action=smush_video_thumbnail&amp;url=https%3A%2F%2Fwww.youtube-nocookie.com%2Fembed%2FGa6tk_rm_GM%3Frel%3D0%26%23038%3Bmodestbranding%3D1&amp;video_width=1290&amp;video_height=0)"><iframe title="Ultimate Farming System walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" src="https://www.youtube-nocookie.com/embed/Ga6tk_rm_GM?rel=0&amp;modestbranding=1"></iframe><noscript><iframe src="https://www.youtube-nocookie.com/embed/Ga6tk_rm_GM?rel=0&#038;modestbranding=1" title="Ultimate Farming System walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></noscript><span class="smush-play-btn" role="button" aria-label="Play video" hidden="" style="display: none;">
+<span tabindex="0" class="smush-play-btn-inner">
+<span>Play</span>
+</span>
+</span></div></figure></li></ul><h1 data-gbh-docs-heading-title="Growth Stages" id="growth-stages">Growth Stages<a class="gbh-docs-heading-anchor" href="#growth-stages" aria-label="Copy link to Growth Stages" title="Copy section link">#</a></h1><p>Crops progress through configurable growth stages. Each stage can have a growth threshold that must be met before the crop advances.</p><p>A typical setup is:</p><ul><li><strong>Stage 1:</strong> Seeds.</li><li><strong>Stage 2:</strong> Small plant.</li><li><strong>Stage 3:</strong> Medium plant.</li><li><strong>Stage 4:</strong> Large plant.</li><li><strong>Harvest state:</strong> Stage 4 with yield available.</li><li><strong>Harvested state:</strong> Stage 4 after yield has been removed.</li><li><strong>Decayed mesh:</strong> Dead-looking small plant.</li></ul><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-001.png?lossy=2&amp;strip=1&amp;avif=1" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-001.png?lossy=2&amp;strip=1&amp;avif=1" class=" lazyloaded" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-001.png?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Regrowth" id="regrowth">Regrowth<a class="gbh-docs-heading-anchor" href="#regrowth" aria-label="Copy link to Regrowth" title="Copy section link">#</a></h1><p>Regrowth lets a plant produce yield again after harvesting.</p><ul><li><strong>Regrow Yield after harvest:</strong> Enables yield regeneration.</li><li><strong>Regrow time:</strong> Time before the crop can produce again.</li><li><strong>Regrow resets to specific stage:</strong> When true, the crop can return to a configured stage such as Stage 1. When false, it returns to the second-to-last stage and regrows only the yield.</li></ul><h1 data-gbh-docs-heading-title="Harvest Types" id="harvest-types">Harvest Types<a class="gbh-docs-heading-anchor" href="#harvest-types" aria-label="Copy link to Harvest Types" title="Copy section link">#</a></h1><p>The system supports whole-plant harvest and pluckable yield. The yield item can be linked to an inventory item. Tool requirements can also be configured by linking a required inventory item.</p><h2 data-gbh-docs-heading-title="Whole Plant Yield" id="whole-plant-yield">Whole Plant Yield<a class="gbh-docs-heading-anchor" href="#whole-plant-yield" aria-label="Copy link to Whole Plant Yield" title="Copy section link">#</a></h2><p>Whole plant yield harvests the complete plant at once.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-002.png?lossy=2&amp;strip=1&amp;avif=1" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-002.png?lossy=2&amp;strip=1&amp;avif=1" class=" lazyloaded" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-002.png?lossy=2&strip=1&avif=1"/></noscript></p><h2 data-gbh-docs-heading-title="Pluckable Yield" id="pluckable-yield">Pluckable Yield<a class="gbh-docs-heading-anchor" href="#pluckable-yield" aria-label="Copy link to Pluckable Yield" title="Copy section link">#</a></h2><p>Pluckable yield is used for plants such as berries or apples. Each item can be plucked individually. The plant only enters the harvested state when all yield has been plucked.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-003.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-003.png?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Crop Quality" id="crop-quality">Crop Quality<a class="gbh-docs-heading-anchor" href="#crop-quality" aria-label="Copy link to Crop Quality" title="Copy section link">#</a></h1><p>Crop quality gives players a reason to care for crops. Quality is defined as <strong>Bronze</strong>, <strong>Silver</strong>, and <strong>Gold</strong>. The configured chances should add up to <strong>1</strong>.</p><p>In the current implementation, fertilizer increases the chance of better crop quality. The quality <strong>factor</strong> can be used to multiply crop stats such as durability, food value, or similar item values.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-004.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-004.png?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Durability, Decay, and Health" id="durability-decay-and-health">Durability, Decay, and Health<a class="gbh-docs-heading-anchor" href="#durability-decay-and-health" aria-label="Copy link to Durability, Decay, and Health" title="Copy section link">#</a></h1><p>Plant durability is split between decay behavior and health/damage behavior.</p><ul><li><strong>Is automatically destroyed after harvest:</strong> Destroys the plant after complete yield harvest.</li><li><strong>Decay after reached maturity:</strong> Starts a decay timer once the plant is mature.</li><li><strong>When decayed plant must be manually removed:</strong> Decayed plants can require damage or tool use to remove, depending on setup.</li><li><strong>Can be Destroyed:</strong> Allows the plant to take damage.</li><li><strong>Health:</strong> If health reaches zero, the plant is destroyed.</li></ul><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-005.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-005.png?lossy=2&strip=1&avif=1"/></noscript></p><p>The decay timer can either set the plant to a decayed state or destroy it automatically. The health bar supports damage-based destruction.</p><h1 data-gbh-docs-heading-title="Growth Requirements" id="growth-requirements">Growth Requirements<a class="gbh-docs-heading-anchor" href="#growth-requirements" aria-label="Copy link to Growth Requirements" title="Copy section link">#</a></h1><p>Crop growth can depend on environmental or resource requirements. When requirements are not met, growth can pause. The system can also define a maximum number of days requirements may fail before the plant dies.</p><ul><li><strong>Oxygen:</strong> Requires oxygen to grow, with oxygen consumption rate.</li><li><strong>Fertilizer:</strong> Requires fertilizer, with consumption and storage values.</li><li><strong>Water:</strong> Requires water, with consumption rate and storage after filling.</li><li><strong>UV:</strong> Requires light exposure.</li><li><strong>Tilled Soil:</strong> Requires prepared soil.</li></ul><p>Regrowth can separately require water, fertilizer, oxygen, and UV.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-006.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-006.png?lossy=2&strip=1&avif=1"/></noscript></p><p>The UV check traces upward. If the trace hits something, UV is blocked unless the hit object has the <strong>UV_Lamp</strong> tag, which satisfies the requirement.</p><h1 data-gbh-docs-heading-title="Seasons" id="seasons">Seasons<a class="gbh-docs-heading-anchor" href="#seasons" aria-label="Copy link to Seasons" title="Copy section link">#</a></h1><p>Plants can be limited to specific seasons. A plant may stop growing outside its valid seasons, decay when out of season, or survive all seasons depending on configuration.</p><ul><li><strong>Only able to grow in these seasons:</strong> Spring, Summer, Autumn, Winter, or a subset.</li><li><strong>Decay when not in season:</strong> Allows out-of-season plants to die.</li><li><strong>Survives all seasons:</strong> Prevents seasonal death.</li></ul><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-007.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-007.png?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Sickness" id="sickness">Sickness<a class="gbh-docs-heading-anchor" href="#sickness" aria-label="Copy link to Sickness" title="Copy section link">#</a></h1><p>The sickness state logic is implemented, but the global infection/sickness selection system is intentionally left for the project to define. You can use the existing state logic and decide how sickness is applied, spread, or cured. A specific item could be required to cure the plant if that fits the project.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-008.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-008.png?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Sprinkler" id="sprinkler">Sprinkler<a class="gbh-docs-heading-anchor" href="#sprinkler" aria-label="Copy link to Sprinkler" title="Copy section link">#</a></h1><p>The sprinkler automatically waters crops within its vicinity. It can be toggled on or off with the interact input.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-009.jpg?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-009.jpg?lossy=2&strip=1&avif=1"/></noscript></p><h1 data-gbh-docs-heading-title="Data Table Configuration" id="data-table-configuration">Data Table Configuration<a class="gbh-docs-heading-anchor" href="#data-table-configuration" aria-label="Copy link to Data Table Configuration" title="Copy section link">#</a></h1><p>The farming system is data-table driven. The data can be edited through the included spreadsheet workflow. Review the variables carefully because they control most crop behavior, including stages, harvest rules, quality, requirements, decay, and seasonal behavior.</p><p><span class="gbh-docs-zoom-frame gbh-docs-zoom-frame--inline"><img decoding="async" alt="03 Farming System screenshot" data-src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-010.png?lossy=2&amp;strip=1&amp;avif=1" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" class="lazyload" data-gbh-docs-zoomable="true" tabindex="0" role="button" aria-label="Open larger image: 03 Farming System screenshot" title="Click to zoom"><span class="gbh-docs-zoom-badge" aria-hidden="true"></span></span><noscript><img decoding="async" alt="03 Farming System screenshot" loading="lazy" src="https://b4159288.smushcdn.com/4159288/wp-content/uploads/docs/Construction%20and%20Survival%20Mechanics/Farming%20System/farming-system-03-farming-system-screenshot-010.png?lossy=2&strip=1&avif=1"/></noscript></p></div><footer class="gbh-docs-article__footer"><nav class="gbh-docs-next-prev" aria-label="Adjacent documentation">
+<a href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/tree-cutting/">
+<span>Previous</span>
+<strong>Tree Cutting</strong>
+</a>
+<a href="https://gamesbyhyper.com/docs/construction-and-survival-mechanics/fishing-system/">
+<span>Next</span>
+<strong>Fishing System</strong>
+</a></nav></footer></article></main><aside class="gbh-docs-toc" data-gbh-docs-toc="" aria-label="On this page"><div class="gbh-docs-toc__head">
+<span>On this page</span>
+<button type="button" class="gbh-docs-icon-button gbh-docs-toc__close" data-gbh-docs-toc-close="" aria-label="Close table of contents">×</button></div><nav data-gbh-docs-toc-list=""><ul><li class="is-depth-1" data-gbh-docs-toc-id="related-videos"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#related-videos" class=""><span class="gbh-docs-toc-number">1</span><span class="gbh-docs-toc-text">Related Videos</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="growth-stages"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#growth-stages" class="is-active"><span class="gbh-docs-toc-number">2</span><span class="gbh-docs-toc-text">Growth Stages</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="regrowth"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#regrowth"><span class="gbh-docs-toc-number">3</span><span class="gbh-docs-toc-text">Regrowth</span></a></div></li><li class="is-depth-1 has-children" data-gbh-docs-toc-id="harvest-types"><div class="gbh-docs-toc-row"><button type="button" class="gbh-docs-toc-toggle" data-gbh-docs-toc-toggle-node="" aria-expanded="true" aria-label="Toggle Harvest Types"></button><a href="#harvest-types"><span class="gbh-docs-toc-number">4</span><span class="gbh-docs-toc-text">Harvest Types</span></a></div><div class="gbh-docs-toc-children"><ul><li class="is-depth-2" data-gbh-docs-toc-id="whole-plant-yield"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#whole-plant-yield"><span class="gbh-docs-toc-number">4.1</span><span class="gbh-docs-toc-text">Whole Plant Yield</span></a></div></li><li class="is-depth-2" data-gbh-docs-toc-id="pluckable-yield"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#pluckable-yield"><span class="gbh-docs-toc-number">4.2</span><span class="gbh-docs-toc-text">Pluckable Yield</span></a></div></li></ul></div></li><li class="is-depth-1" data-gbh-docs-toc-id="crop-quality"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#crop-quality"><span class="gbh-docs-toc-number">5</span><span class="gbh-docs-toc-text">Crop Quality</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="durability-decay-and-health"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#durability-decay-and-health"><span class="gbh-docs-toc-number">6</span><span class="gbh-docs-toc-text">Durability, Decay, and Health</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="growth-requirements"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#growth-requirements"><span class="gbh-docs-toc-number">7</span><span class="gbh-docs-toc-text">Growth Requirements</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="seasons"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#seasons"><span class="gbh-docs-toc-number">8</span><span class="gbh-docs-toc-text">Seasons</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="sickness"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#sickness"><span class="gbh-docs-toc-number">9</span><span class="gbh-docs-toc-text">Sickness</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="sprinkler"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#sprinkler"><span class="gbh-docs-toc-number">10</span><span class="gbh-docs-toc-text">Sprinkler</span></a></div></li><li class="is-depth-1" data-gbh-docs-toc-id="data-table-configuration"><div class="gbh-docs-toc-row"><span class="gbh-docs-toc-spacer" aria-hidden="true"></span><a href="#data-table-configuration"><span class="gbh-docs-toc-number">11</span><span class="gbh-docs-toc-text">Data Table Configuration</span></a></div></li></ul></nav></aside></div></div> <script>document.documentElement.style.setProperty('--scrollbar-offset', window.innerWidth - document.documentElement.clientWidth + 'px' );</script> <script type="speculationrules">{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/gbh-v2/*","/wp-content/themes/kadence/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}</script> <script>(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();</script> <script async="" src="//static.klaviyo.com/onsite/js/T2e3B5/klaviyo.js?ver=3.8.0"></script><script data-wp-strategy="async" id="google-tag-manager-js" src="https://www.googletagmanager.com/gtag/js?id=G-VK9YY0RNJC"></script> <script data-optimized="1" id="wp-hooks-js" src="https://gamesbyhyper.com/wp-content/litespeed/js/ca130efc49232fd349cbdd30f9ab8277.js?ver=288db"></script> <script data-optimized="1" id="wp-i18n-js" src="https://gamesbyhyper.com/wp-content/litespeed/js/f2e95268c560541f39e26c72b72cbb14.js?ver=cd3cb"></script> <script id="wp-i18n-js-after">wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after</script> <script data-optimized="1" id="woocommerce-google-analytics-integration-js" src="https://gamesbyhyper.com/wp-content/litespeed/js/1a4de2ec3c35c09020563b5932f35745.js?ver=f94ff"></script> <script id="gbh-notifications-js-after">(function(){
+  'use strict';
+
+  var ajaxUrl = "https:\/\/gamesbyhyper.com\/wp-admin\/admin-ajax.php";
+  var readLabel = "Read";
+
+  function ready(callback) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', callback, { once: true });
+      return;
+    }
+    callback();
+  }
+
+  function closest(target, selector) {
+    var node = target && target.nodeType === 1 ? target : target && target.parentElement;
+    return node && node.closest ? node.closest(selector) : null;
+  }
+
+  function setHidden(element, hidden) {
+    if (!element) return;
+    if (hidden) {
+      element.setAttribute('hidden', 'hidden');
+    } else {
+      element.removeAttribute('hidden');
+    }
+  }
+
+  function parseJson(response) {
+    return response.text().then(function(text){
+      try {
+        return text ? JSON.parse(text) : null;
+      } catch (error) {
+        return null;
+      }
+    });
+  }
+
+  ready(function(){
+    var root = document.querySelector('[data-gbh-notifications]');
+    var historyRoot = document.querySelector('[data-gbh-notifications-history]');
+    if (!root && !historyRoot) return;
+
+    var isGuest = root && root.getAttribute('data-gbh-notifications-guest') === '1';
+
+    function setCount(count) {
+      if (!root) return;
+      var badge = root.querySelector('[data-gbh-notifications-count]');
+      if (!badge) return;
+      count = parseInt(count || 0, 10);
+      badge.textContent = String(count);
+      setHidden(badge, count <= 0);
+      var toggle = root.querySelector('[data-gbh-notifications-toggle]');
+      if (toggle) {
+        toggle.setAttribute('aria-label', count > 0 ? 'Notifications ' + count : 'Notifications');
+      }
+    }
+
+    function request(action, data) {
+      data = data || {};
+      var body = new URLSearchParams();
+      body.set('action', action);
+      body.set('nonce', (root && root.getAttribute('data-nonce')) || (historyRoot && historyRoot.getAttribute('data-nonce')) || '');
+      Object.keys(data).forEach(function(key){
+        body.set(key, data[key]);
+      });
+      return fetch(ajaxUrl, {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
+        body: body.toString()
+      }).then(parseJson);
+    }
+
+    function updateTabCount(name, delta) {
+      if (!historyRoot) return;
+      historyRoot.querySelectorAll('[data-gbh-notification-tab-count="' + name + '"]').forEach(function(countNode){
+        var next = (parseInt(countNode.textContent, 10) || 0) + delta;
+        countNode.textContent = String(Math.max(0, next));
+      });
+    }
+
+    function markItemRead(button) {
+      var item = closest(button, '[data-gbh-notification-id]');
+      if (!item) return;
+      var wasUnread = item.classList.contains('is-unread');
+      item.classList.remove('is-unread');
+      item.classList.add('is-read');
+      item.setAttribute('data-gbh-notification-status', 'read');
+      if (!item.querySelector('[data-gbh-notification-read-status]')) {
+        var status = document.createElement('span');
+        status.className = 'gbh-notification-item__status is-read';
+        status.setAttribute('data-gbh-notification-read-status', '');
+        status.textContent = readLabel;
+        button.insertAdjacentElement('afterend', status);
+      }
+      button.remove();
+      if (wasUnread) {
+        updateTabCount('unread', -1);
+        updateTabCount('read', 1);
+      }
+    }
+
+    function loadList() {
+      if (!root || isGuest) return Promise.resolve(null);
+      return request('gbh_notifications_list').then(function(resp){
+        if (resp && resp.success && resp.data) {
+          var list = root.querySelector('[data-gbh-notifications-list]');
+          if (list) {
+            list.innerHTML = resp.data.html || '';
+          }
+          setCount(resp.data.count || 0);
+        }
+        return resp;
+      });
+    }
+
+    if (root) {
+      root.addEventListener('click', function(event){
+        var toggle = closest(event.target, '[data-gbh-notifications-toggle]');
+        if (!toggle) return;
+        var panel = root.querySelector('[data-gbh-notifications-panel]');
+        var open = panel && panel.hasAttribute('hidden');
+        setHidden(panel, !open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open && !isGuest) {
+          loadList();
+        }
+      });
+
+      document.addEventListener('click', function(event){
+        if (closest(event.target, '[data-gbh-notifications]')) return;
+        setHidden(root.querySelector('[data-gbh-notifications-panel]'), true);
+        var toggle = root.querySelector('[data-gbh-notifications-toggle]');
+        if (toggle) {
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    document.addEventListener('click', function(event){
+      var button = closest(event.target, '[data-gbh-notification-read]');
+      if (!button || isGuest) return;
+      button.disabled = true;
+      request('gbh_notifications_mark_read', { notification_id: button.getAttribute('data-gbh-notification-read') || '' }).then(function(resp){
+        markItemRead(button);
+        if (resp && resp.success && resp.data) {
+          setCount(resp.data.count || 0);
+        }
+        return loadList();
+      }).catch(function(){
+        button.disabled = false;
+      });
+    });
+
+    document.addEventListener('click', function(event){
+      var button = closest(event.target, '[data-gbh-notifications-read-all]');
+      if (!button || isGuest) return;
+      request('gbh_notifications_mark_read', { notification_id: 0 }).then(loadList);
+    });
+  });
+})();
+//# sourceURL=gbh-notifications-js-after</script> <script id="smush-detector-js-extra">var smush_detector = {"ajax_url":"https://gamesbyhyper.com/wp-admin/admin-ajax.php","nonce":"46362bf49c","is_mobile":"","data_store":{"type":"post-meta","data":{"post_id":297956}},"previous_data_version":"2","previous_data_hash":"b2ab0bcc1fbafb85ed33a1fbcc67cfff"};
+//# sourceURL=smush-detector-js-extra</script> <script data-optimized="1" id="smush-detector-js" src="https://gamesbyhyper.com/wp-content/litespeed/js/8219a02d7356eacc82af0deaad603277.js?ver=68211"></script> <script id="kl-identify-browser-js-extra">var klUser = {"current_user_email":"","commenter_email":""};
+//# sourceURL=kl-identify-browser-js-extra</script> <script id="kl-identify-browser-js" src="https://gamesbyhyper.com/wp-content/plugins/klaviyo/inc/js/kl-identify-browser.js?ver=3.8.0"></script> <script id="gbh-docs-experience-js-extra">var gbhDocsExperience = {"ajaxUrl":"https://gamesbyhyper.com/wp-admin/admin-ajax.php","nonce":"21f7dd4edc","searchAction":"gbh_docs_experience_search","viewerContextAction":"gbh_v2_viewer_context","minChars":"2","tocMaxDepth":"6","tocCollapseDepth":"2","tocCollapseMinChildren":"3","defaultTheme":"dark","themeStorageKey":"gbhDocsThemeV3","noResults":"No documentation found.","searching":"Searching...","copiedLink":"Copied"};
+//# sourceURL=gbh-docs-experience-js-extra</script> <script data-optimized="1" defer="" id="gbh-docs-experience-js" src="https://gamesbyhyper.com/wp-content/litespeed/js/20c3b685df092cf8ddad0f170aa9f33f.js?ver=61d50"></script> <script defer="" data-no-optimize="1" id="smush-lazy-load-js-before">var smushLazyLoadOptions = {"autoResizingEnabled":true,"autoResizeOptions":{"precision":5,"skipAutoWidth":true}};
+//# sourceURL=smush-lazy-load-js-before</script> <script defer="" data-no-optimize="1" id="smush-lazy-load-js" src="https://gamesbyhyper.com/wp-content/plugins/wp-smush-pro/app/assets/js/smush-lazy-load.min.js?ver=4.1.2"></script> <script id="woocommerce-google-analytics-integration-data-js-after">window.ga4w = { data: {"cart":{"items":[],"coupons":[],"totals":{"currency_code":"USD","total_price":0,"currency_minor_unit":2}},"list_name":"Product List"}, settings: {"tracker_function_name":"gtag","events":["purchase","add_to_cart","remove_from_cart","view_item_list","select_content","view_item","begin_checkout","add_shipping_info","add_payment_info"],"identifier":"product_id","currency":{"decimalSeparator":",","thousandSeparator":".","precision":2}} }; document.dispatchEvent(new Event("ga4w:ready"));
+//# sourceURL=woocommerce-google-analytics-integration-data-js-after</script> <script type="text/javascript">(function (undefined) {let scriptOptions={"_localizedStrings":{"redirect_overlay_title":"Hold On","redirect_overlay_text":"You are being redirected to another page,<br>it may take a few seconds.","webview_notification_text":"The selected provider doesn't support embedded browsers!"},"_targetWindow":"prefer-popup","_redirectOverlay":"overlay-with-spinner-and-message","_unsupportedWebviewBehavior":""};
+/**
+ * Used when Cross-Origin-Opener-Policy blocked the access to the opener. We can't have a reference of the opened windows, so we should attempt to refresh only the windows that has opened popups.
+ */
+window._nslHasOpenedPopup = false;
+window._nslWebViewNoticeElement = null;
+
+window.NSLPopup = function (url, title, w, h) {
+
+    /**
+     * Cross-Origin-Opener-Policy blocked the access to the opener
+     */
+    if (typeof BroadcastChannel === "function") {
+        const _nslLoginBroadCastChannel = new BroadcastChannel('nsl_login_broadcast_channel');
+        _nslLoginBroadCastChannel.onmessage = (event) => {
+            if (window?._nslHasOpenedPopup && event.data?.action === 'redirect') {
+                window._nslHasOpenedPopup = false;
+
+                const url = event.data?.href;
+                _nslLoginBroadCastChannel.close();
+                if (typeof window.nslRedirect === 'function') {
+                    window.nslRedirect(url);
+                } else {
+                    window.opener.location = url;
+                }
+            }
+        };
+    }
+
+    const userAgent = navigator.userAgent,
+        mobile = function () {
+            return /\b(iPhone|iP[ao]d)/.test(userAgent) ||
+                /\b(iP[ao]d)/.test(userAgent) ||
+                /Android/i.test(userAgent) ||
+                /Mobile/i.test(userAgent);
+        },
+        screenX = window.screenX !== undefined ? window.screenX : window.screenLeft,
+        screenY = window.screenY !== undefined ? window.screenY : window.screenTop,
+        outerWidth = window.outerWidth !== undefined ? window.outerWidth : document.documentElement.clientWidth,
+        outerHeight = window.outerHeight !== undefined ? window.outerHeight : document.documentElement.clientHeight - 22,
+        targetWidth = mobile() ? null : w,
+        targetHeight = mobile() ? null : h,
+        left = parseInt(screenX + (outerWidth - targetWidth) / 2, 10),
+        right = parseInt(screenY + (outerHeight - targetHeight) / 2.5, 10),
+        features = [];
+    if (targetWidth !== null) {
+        features.push('width=' + targetWidth);
+    }
+    if (targetHeight !== null) {
+        features.push('height=' + targetHeight);
+    }
+    features.push('left=' + left);
+    features.push('top=' + right);
+    features.push('scrollbars=1');
+
+    const newWindow = window.open(url, title, features.join(','));
+
+    if (window.focus) {
+        newWindow.focus();
+    }
+
+    window._nslHasOpenedPopup = true;
+
+    return newWindow;
+};
+
+let isWebView = null;
+
+function checkWebView() {
+    if (isWebView === null) {
+        function _detectOS(ua) {
+            if (/Android/.test(ua)) {
+                return "Android";
+            } else if (/iPhone|iPad|iPod/.test(ua)) {
+                return "iOS";
+            } else if (/Windows/.test(ua)) {
+                return "Windows";
+            } else if (/Mac OS X/.test(ua)) {
+                return "Mac";
+            } else if (/CrOS/.test(ua)) {
+                return "Chrome OS";
+            } else if (/Firefox/.test(ua)) {
+                return "Firefox OS";
+            }
+            return "";
+        }
+
+        function _detectBrowser(ua) {
+            let android = /Android/.test(ua);
+
+            if (/Opera Mini/.test(ua) || / OPR/.test(ua) || / OPT/.test(ua)) {
+                return "Opera";
+            } else if (/CriOS/.test(ua)) {
+                return "Chrome for iOS";
+            } else if (/Edge/.test(ua)) {
+                return "Edge";
+            } else if (android && /Silk\//.test(ua)) {
+                return "Silk";
+            } else if (/Chrome/.test(ua)) {
+                return "Chrome";
+            } else if (/Firefox/.test(ua)) {
+                return "Firefox";
+            } else if (android) {
+                return "AOSP";
+            } else if (/MSIE|Trident/.test(ua)) {
+                return "IE";
+            } else if (/Safari\//.test(ua)) {
+                return "Safari";
+            } else if (/AppleWebKit/.test(ua)) {
+                return "WebKit";
+            }
+            return "";
+        }
+
+        function _detectBrowserVersion(ua, browser) {
+            if (browser === "Opera") {
+                return /Opera Mini/.test(ua) ? _getVersion(ua, "Opera Mini/") :
+                    / OPR/.test(ua) ? _getVersion(ua, " OPR/") :
+                        _getVersion(ua, " OPT/");
+            } else if (browser === "Chrome for iOS") {
+                return _getVersion(ua, "CriOS/");
+            } else if (browser === "Edge") {
+                return _getVersion(ua, "Edge/");
+            } else if (browser === "Chrome") {
+                return _getVersion(ua, "Chrome/");
+            } else if (browser === "Firefox") {
+                return _getVersion(ua, "Firefox/");
+            } else if (browser === "Silk") {
+                return _getVersion(ua, "Silk/");
+            } else if (browser === "AOSP") {
+                return _getVersion(ua, "Version/");
+            } else if (browser === "IE") {
+                return /IEMobile/.test(ua) ? _getVersion(ua, "IEMobile/") :
+                    /MSIE/.test(ua) ? _getVersion(ua, "MSIE ")
+                        :
+                        _getVersion(ua, "rv:");
+            } else if (browser === "Safari") {
+                return _getVersion(ua, "Version/");
+            } else if (browser === "WebKit") {
+                return _getVersion(ua, "WebKit/");
+            }
+            return "0.0.0";
+        }
+
+        function _getVersion(ua, token) {
+            try {
+                return _normalizeSemverString(ua.split(token)[1].trim().split(/[^\w\.]/)[0]);
+            } catch (o_O) {
+            }
+            return "0.0.0";
+        }
+
+        function _normalizeSemverString(version) {
+            const ary = version.split(/[\._]/);
+            return (parseInt(ary[0], 10) || 0) + "." +
+                (parseInt(ary[1], 10) || 0) + "." +
+                (parseInt(ary[2], 10) || 0);
+        }
+
+        function _isWebView(ua, os, browser, version, options) {
+            switch (os + browser) {
+                case "iOSSafari":
+                    return false;
+                case "iOSWebKit":
+                    return _isWebView_iOS(options);
+                case "AndroidAOSP":
+                    return false;
+                case "AndroidChrome":
+                    return parseFloat(version) >= 42 ? /; wv/.test(ua) : /\d{2}\.0\.0/.test(version) ? true : _isWebView_Android(options);
+            }
+            return false;
+        }
+
+        function _isWebView_iOS(options) {
+            const document = (window["document"] || {});
+
+            if ("WEB_VIEW" in options) {
+                return options["WEB_VIEW"];
+            }
+            return !("fullscreenEnabled" in document || "webkitFullscreenEnabled" in document || false);
+        }
+
+        function _isWebView_Android(options) {
+            if ("WEB_VIEW" in options) {
+                return options["WEB_VIEW"];
+            }
+            return !("requestFileSystem" in window || "webkitRequestFileSystem" in window || false);
+        }
+
+        const options = {},
+            nav = window.navigator || {},
+            ua = nav.userAgent || "",
+            os = _detectOS(ua),
+            browser = _detectBrowser(ua),
+            browserVersion = _detectBrowserVersion(ua, browser);
+
+        isWebView = _isWebView(ua, os, browser, browserVersion, options);
+    }
+
+    return isWebView;
+}
+
+function isAllowedWebViewForUserAgent(provider) {
+    const facebookAllowedWebViews = [
+        'Instagram',
+        'FBAV',
+        'FBAN'
+    ];
+    let whitelist = [];
+
+    if (provider && provider === 'facebook') {
+        whitelist = facebookAllowedWebViews;
+    }
+
+    const nav = window.navigator || {},
+        ua = nav.userAgent || "";
+
+    if (whitelist.length && ua.match(new RegExp(whitelist.join('|')))) {
+        return true;
+    }
+
+    return false;
+}
+
+function disableButtonInWebView(providerButtonElement) {
+    if (providerButtonElement) {
+        providerButtonElement.classList.add('nsl-disabled-provider');
+        providerButtonElement.setAttribute('href', '#');
+
+        providerButtonElement.addEventListener('pointerdown', (e) => {
+            if (!window._nslWebViewNoticeElement) {
+                window._nslWebViewNoticeElement = document.createElement('div');
+                window._nslWebViewNoticeElement.id = "nsl-notices-fallback";
+                window._nslWebViewNoticeElement.addEventListener('pointerdown', function (e) {
+                    this.parentNode.removeChild(this);
+                    window._nslWebViewNoticeElement = null;
+                });
+                const webviewNoticeHTML = '<div class="error"><p>' + scriptOptions._localizedStrings.webview_notification_text + '</p></div>';
+
+                window._nslWebViewNoticeElement.insertAdjacentHTML("afterbegin", webviewNoticeHTML);
+                document.body.appendChild(window._nslWebViewNoticeElement);
+            }
+        });
+    }
+
+}
+
+window._nslDOMReady(function () {
+
+    window.nslRedirect = function (url) {
+        if (scriptOptions._redirectOverlay) {
+            const overlay = document.createElement('div');
+            overlay.id = "nsl-redirect-overlay";
+            let overlayHTML = '';
+            const overlayContainer = "<div id='nsl-redirect-overlay-container'>",
+                overlayContainerClose = "</div>",
+                overlaySpinner = "<div id='nsl-redirect-overlay-spinner'></div>",
+                overlayTitle = "<p id='nsl-redirect-overlay-title'>" + scriptOptions._localizedStrings.redirect_overlay_title + "</p>",
+                overlayText = "<p id='nsl-redirect-overlay-text'>" + scriptOptions._localizedStrings.redirect_overlay_text + "</p>";
+
+            switch (scriptOptions._redirectOverlay) {
+                case "overlay-only":
+                    break;
+                case "overlay-with-spinner":
+                    overlayHTML = overlayContainer + overlaySpinner + overlayContainerClose;
+                    break;
+                default:
+                    overlayHTML = overlayContainer + overlaySpinner + overlayTitle + overlayText + overlayContainerClose;
+                    break;
+            }
+
+            overlay.insertAdjacentHTML("afterbegin", overlayHTML);
+            document.body.appendChild(overlay);
+        }
+
+        window.location = url;
+    };
+
+    let targetWindow = scriptOptions._targetWindow || 'prefer-popup',
+        lastPopup = false;
+
+
+    document.addEventListener('click', function (e) {
+        if (e.target) {
+            const buttonLinkElement = e.target.closest('a[data-plugin="nsl"][data-action="connect"]') || e.target.closest('a[data-plugin="nsl"][data-action="link"]');
+            if (buttonLinkElement) {
+                if (lastPopup && !lastPopup.closed) {
+                    e.preventDefault();
+                    lastPopup.focus();
+                } else {
+
+                    let href = buttonLinkElement.href,
+                        success = false;
+                    if (href.indexOf('?') !== -1) {
+                        href += '&';
+                    } else {
+                        href += '?';
+                    }
+
+                    const redirectTo = buttonLinkElement.dataset.redirect;
+                    if (redirectTo === 'current') {
+                        href += 'redirect=' + encodeURIComponent(window.location.href) + '&';
+                    } else if (redirectTo && redirectTo !== '') {
+                        href += 'redirect=' + encodeURIComponent(redirectTo) + '&';
+                    }
+
+                    if (targetWindow !== 'prefer-same-window' && checkWebView()) {
+                        targetWindow = 'prefer-same-window';
+                    }
+
+                    if (targetWindow === 'prefer-popup') {
+                        lastPopup = NSLPopup(href + 'display=popup', 'nsl-social-connect', buttonLinkElement.dataset.popupwidth, buttonLinkElement.dataset.popupheight);
+                        if (lastPopup) {
+                            success = true;
+                            e.preventDefault();
+                        }
+                    } else if (targetWindow === 'prefer-new-tab') {
+                        const newTab = window.open(href + 'display=popup', '_blank');
+                        if (newTab) {
+                            if (window.focus) {
+                                newTab.focus();
+                            }
+                            success = true;
+                            window._nslHasOpenedPopup = true;
+                            e.preventDefault();
+                        }
+                    }
+
+                    if (!success) {
+                        window.location = href;
+                        e.preventDefault();
+                    }
+                }
+            }
+        }
+    });
+
+    let buttonCountChanged = false;
+
+    const googleLoginButtons = document.querySelectorAll(' a[data-plugin="nsl"][data-provider="google"]');
+    if (googleLoginButtons.length && checkWebView()) {
+        googleLoginButtons.forEach(function (googleLoginButton) {
+            if (scriptOptions._unsupportedWebviewBehavior === 'disable-button') {
+                disableButtonInWebView(googleLoginButton);
+            } else {
+                googleLoginButton.remove();
+                buttonCountChanged = true;
+            }
+        });
+    }
+
+    const facebookLoginButtons = document.querySelectorAll(' a[data-plugin="nsl"][data-provider="facebook"]');
+    if (facebookLoginButtons.length && checkWebView() && /Android/.test(window.navigator.userAgent) && !isAllowedWebViewForUserAgent('facebook')) {
+        facebookLoginButtons.forEach(function (facebookLoginButton) {
+            if (scriptOptions._unsupportedWebviewBehavior === 'disable-button') {
+                disableButtonInWebView(facebookLoginButton);
+            } else {
+                facebookLoginButton.remove();
+                buttonCountChanged = true;
+            }
+        });
+    }
+
+    const separators = document.querySelectorAll('div.nsl-separator');
+    if (buttonCountChanged && separators.length) {
+        separators.forEach(function (separator) {
+            const separatorParentNode = separator.parentNode;
+            if (separatorParentNode) {
+                const separatorButtonContainer = separatorParentNode.querySelector('div.nsl-container-buttons');
+                if (separatorButtonContainer && !separatorButtonContainer.hasChildNodes()) {
+                    separator.remove();
+                }
+            }
+        })
+    }
+});})();</script> <script>(function() {
+                var storageKey = 'hyper_license_selector_active_license';
+                var queryArg = 'hyper_license';
+                var currentCode = 'individual';
+                var defaultCode = 'individual';
+                var validCodes = ["individual","studio","enterprise"];
+
+                function isValid(code) {
+                    return validCodes.indexOf(code) !== -1;
+                }
+
+                function moveArchiveSelector() {
+                    var selector = document.querySelector('.hyper-tiered-pricing-selector--archive');
+                    if (!selector) {
+                        return;
+                    }
+                    var orderingWrap = document.querySelector('.kadence-shop-top-item.kadence-woo-ordering');
+                    var orderingForm = orderingWrap ? orderingWrap.querySelector('.woocommerce-ordering') : document.querySelector('.woocommerce-ordering');
+                    if (!orderingForm) {
+                        return;
+                    }
+                    var mount = orderingWrap || orderingForm.parentElement;
+                    if (!mount || selector.parentElement === mount) {
+                        if (mount) {
+                            selector.classList.add('hyper-tiered-pricing-selector--mounted');
+                            mount.classList.add('hyper-tiered-pricing-ordering-wrap');
+                        }
+                        return;
+                    }
+                    mount.insertBefore(selector, orderingForm);
+                    selector.classList.add('hyper-tiered-pricing-selector--mounted');
+                    mount.classList.add('hyper-tiered-pricing-ordering-wrap');
+                }
+
+                function cleanCurrentUrl() {
+                    var url = new URL(window.location.href);
+                    url.searchParams.delete(queryArg);
+                    return url.toString();
+                }
+
+                function buildSwitchUrl(code) {
+                    var url = new URL(cleanCurrentUrl());
+                    url.searchParams.set(queryArg, code);
+                    return url.toString();
+                }
+
+                function syncSelectors(code) {
+                    document.querySelectorAll('[data-hyper-license-selector] select').forEach(function(select) {
+                        if (select.value !== code) {
+                            select.value = code;
+                        }
+                    });
+                }
+
+                try {
+                    var currentUrl = new URL(window.location.href);
+                    var hasParam = currentUrl.searchParams.has(queryArg);
+
+                    if (hasParam && isValid(currentCode)) {
+                        window.localStorage.setItem(storageKey, currentCode);
+                    } else if (isValid(currentCode) && currentCode !== defaultCode) {
+                        window.localStorage.setItem(storageKey, currentCode);
+                    }
+
+                    if (isValid(currentCode)) {
+                        syncSelectors(currentCode);
+                    }
+
+                    moveArchiveSelector();
+                } catch (err) {}
+
+                document.addEventListener('change', function(event) {
+                    var target = event.target && event.target.closest ? event.target.closest('[data-hyper-license-selector] select') : null;
+                    if (!target || !target.value || !isValid(target.value)) {
+                        return;
+                    }
+
+                    var wrapper = target.closest('[data-hyper-license-selector]');
+                    var selectedCode = target.value;
+                    try {
+                        window.localStorage.setItem(storageKey, selectedCode);
+                    } catch (err) {}
+
+                    if (!wrapper || !wrapper.getAttribute('data-hyper-license-ajax') || !wrapper.getAttribute('data-hyper-license-nonce') || !window.fetch) {
+                        window.location.href = buildSwitchUrl(selectedCode);
+                        return;
+                    }
+
+                    target.disabled = true;
+                    var body = new URLSearchParams();
+                    body.set('action', 'hyper_tiered_pricing_set_tier');
+                    body.set('nonce', wrapper.getAttribute('data-hyper-license-nonce'));
+                    body.set('tier', selectedCode);
+
+                    window.fetch(wrapper.getAttribute('data-hyper-license-ajax'), {
+                        method: 'POST',
+                        credentials: 'same-origin',
+                        headers: {
+                            'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8'
+                        },
+                        body: body.toString()
+                    }).then(function(response) {
+                        return response.json();
+                    }).then(function(payload) {
+                        if (!payload || !payload.success) {
+                            throw new Error('License change failed.');
+                        }
+                        window.location.href = cleanCurrentUrl();
+                    }).catch(function() {
+                        window.location.href = buildSwitchUrl(selectedCode);
+                    });
+                });
+
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', moveArchiveSelector);
+                } else {
+                    moveArchiveSelector();
+                }
+                window.addEventListener('load', moveArchiveSelector);
+            }());</script> 
+
+
+<div class="gbh-docs-lightbox" role="dialog" aria-modal="true" data-gbh-docs-lightbox="true"><button class="gbh-docs-lightbox__close" type="button" aria-label="Close image">×</button><div class="gbh-docs-lightbox__viewport" data-gbh-docs-lightbox-viewport=""><img class="gbh-docs-lightbox__image" alt="" draggable="false"><div class="gbh-docs-lightbox__lens" data-gbh-docs-lightbox-lens="" aria-hidden="true"><img alt="" draggable="false"></div></div><div class="gbh-docs-lightbox__controls" aria-label="Image zoom controls"><button type="button" data-gbh-docs-zoom-out="" aria-label="Zoom out">-</button><output data-gbh-docs-zoom-level="">100%</output><button type="button" data-gbh-docs-zoom-in="" aria-label="Zoom in">+</button><button type="button" data-gbh-docs-zoom-reset="" aria-label="Reset zoom">1:1</button></div></div><div id="dynamic-react-root"></div></body></html>
